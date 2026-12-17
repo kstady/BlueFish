@@ -18,11 +18,6 @@
 \newcommand {\ungraded }[0]{}
 \newcommand {\xmDefaultPreamble }[0]{xmPreamble.tex}
 \newcommand {\tcbpkgprefix }[0]{}
-\newcommand {\xmDefaultPrintstyle }[0]{xmPrintstyle.sty}
-\newcommand {\luastring }[1]{"\luatexluaescapestring {#1}"}
-\newcommand {\luastringO }[1]{\luastring {\unexpanded \expandafter {#1}}}
-\newcommand {\luastringN }[1]{\luastring {\unexpanded {#1}}}
-\newcommand {\RestoreMathJaxEnvironment }[1]{\expandafter \let \csname #1\expandafter \endcsname \csname mathjax-#1\endcsname \expandafter \let \csname end#1\expandafter \endcsname \csname mathjax-end#1\endcsname }
 \newcommand {\DeclareMicrotypeVariants }[1]{}
 \newcommand {\DeclareMicrotypeAlias }[2]{}
 \newcommand {\LoadMicrotypeFile }[1]{}
@@ -36,6 +31,11 @@
 \newcommand {\noprotrusionifhmode }[0]{}
 \newcommand {\lsstyle }[0]{}
 \newcommand {\lslig }[1]{#1}
+\newcommand {\xmDefaultPrintstyle }[0]{xmPrintstyle.sty}
+\newcommand {\luastring }[1]{"\luatexluaescapestring {#1}"}
+\newcommand {\luastringO }[1]{\luastring {\unexpanded \expandafter {#1}}}
+\newcommand {\luastringN }[1]{\luastring {\unexpanded {#1}}}
+\newcommand {\RestoreMathJaxEnvironment }[1]{\expandafter \let \csname #1\expandafter \endcsname \csname mathjax-#1\endcsname \expandafter \let \csname end#1\expandafter \endcsname \csname mathjax-end#1\endcsname }
 \newcommand {\maketitle }[0]{}
 \newcommand {\problem }[0]{ }
 \newcommand {\exercise }[0]{ }
@@ -94,11 +94,11 @@ number is added to <span class='mathjax-inline'>\(3.\)</span>
                                                                   
 <div class='center'>
 <!--  l. 51  --><!--  l. 52  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-1e5f3226d04210bcb773b20e8e60d8db.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal number line from negative 5 to 10, with tick marks and labels for each
-integer. There is a solid black dot at 3. The word “Start” is written below the number
-3 in green. A series of connected, blue arches move rightward from 3, landing on each
-integer until stopping with a right-pointing arrow at 10. The word “Stop” is written
-below the number 10 in orange. The equation ”3 plus 7 equals 10” is displayed
-centered above the arches. </details>
+integer. There is a solid black dot at 3. The word “Start” is written below the
+number 3 in green. A series of connected, blue arches move rightward from 3, landing
+on each integer until stopping with a right-pointing arrow at 10. The word “Stop” is
+written below the number 10 in orange. The equation ”3 plus 7 equals 10” is
+displayed centered above the arches. </details>
 </div>
 </div> </div>
 <div class='theorem-like problem-environment example' id='problem4' titletext=' example'><a id='x1-1010r4'></a>
@@ -115,9 +115,9 @@ number is added to <span class='mathjax-inline'>\(3.\)</span>
 
                                                                   
 <details><summary>Show Alt Text</summary> Horizontal number line from negative 5 to 10, with tick marks and labels for each
-integer. There is a solid black dot at 3. The word “Start” is written below the number
-3 in green. A series of connected, blue arches move leftward from 3, landing on each
-integer until stopping with a left-pointing arrow at negative 4. The word
+integer. There is a solid black dot at 3. The word “Start” is written below the
+number 3 in green. A series of connected, blue arches move leftward from 3, landing
+on each integer until stopping with a left-pointing arrow at negative 4. The word
 “Stop” is written below the number negative 4 in orange. The equation “3
 plus negative 7 equals negative 4” is displayed centered above the arches.
 </details></div>
