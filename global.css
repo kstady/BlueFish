@@ -729,6 +729,31 @@ main table.tabular tr:first-child td {
   border-bottom: 1px solid #000;
 }
 
+/* Add horizontal padding to your table cells (th and td) in global.css  You can adjust 1.25em up or down until the gap matches your PDF. */
+main .tabular table,
+main table {
+  width: auto !important;
+  border-top: 2px solid #000 !important;
+  border-bottom: 2px solid #000 !important;
+  border-collapse: collapse !important;
+}
+
+main .tabular th,
+main .tabular td,
+main table th,
+main table td {
+  padding-left: 1.5em !important;
+  padding-right: 1.5em !important;
+}
+
+main .tabular tr:first-child th,
+main .tabular tr:first-child td,
+main table tr:first-child th,
+main table tr:first-child td {
+  border-bottom: 1px solid #000 !important;
+}
+
+
 
 /* ******** Done with changes ********************************  */
 
