@@ -715,6 +715,20 @@ main table.tabular {
   width: auto;
 }
 
+/*• Add top and bottom borders directly to the table and header row in CSS:*/
+
+main table.tabular {
+  width: auto;
+  border-top: 2px solid #000;
+  border-bottom: 2px solid #000;
+  border-collapse: collapse;
+}
+
+main table.tabular tr:first-child th,
+main table.tabular tr:first-child td {
+  border-bottom: 1px solid #000;
+}
+
 
 /* ******** Done with changes ********************************  */
 
