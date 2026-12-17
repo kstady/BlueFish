@@ -1,0 +1,468 @@
+\documentclass{ximera}[font=12pt]
+
+\usepackage[table]{xcolor}
+\usepackage[letterspace=40]{microtype}
+\usetikzlibrary{positioning, shapes.callouts, shadows.blur, calc}
+
+\usepackage{booktabs}
+
+
+\usepackage{xcolor}
+\usepackage{colortbl}
+\definecolor{deepNavy}{HTML}{0B2545}
+\definecolor{burntOrange}{HTML}{B34700}
+\definecolor{cobaltSteel}{HTML}{26547C}
+\definecolor{accessibleOrange}{HTML}{B34700}
+\definecolor{richPlum}{HTML}{6B2D5C}
+\definecolor{cardBorder}{HTML}{D0D7DE}
+
+
+\title{Whole Numbers}
+\author{Kelly Stady}
+\license{CC: 0}
+
+\begin{document}
+
+\begin{abstract}
+
+\end{abstract}
+
+\maketitle
+
+
+\label{xim:WholeNumbers}
+
+
+\section*{Counting Numbers and Whole Numbers}
+
+We count using the numbers $1, 2, 3, 4, \ldots$ so this set of numbers is called the \textbf{counting numbers}.  To account for the absence of something, we can add the number $0$ to the set of counting numbers.  This new set of numbers is called the set of \textbf{whole numbers}.
+
+\begin{align*}
+\textbf{Counting Numbers:} & \hspace{0.08in} \{1, 2, 3, \dots\} \\[1.8ex]
+\textbf{Whole Numbers:} & \hspace{0.08in}  \{0, 1, 2, 3, \dots\} \\[1.8ex]
+%& \\ % For extra vertical space!
+\end{align*}
+\begin{remark}
+The counting numbers are also called the \textbf{natural numbers}.
+\end{remark}
+
+Counting numbers are used when a concept requires at least one of something to exist and whole numbers are used when zero is needed to represent a starting point or the complete absence of something.
+
+\begin{problem}
+    Determine whether the set of \textbf{counting numbers} or the set of \textbf{whole numbers} is the most appropriate to use.
+
+    \begin{center}
+        \textbf{Store Inventory}: \ Keeping track of how many laptops are left in stock.
+    \end{center}
+
+    \begin{multipleChoice}
+    \choice{Counting Numbers}
+    \choice[correct]{Whole Numbers}
+    \end{multipleChoice}
+
+    \begin{feedback}
+    If a store sells out of an item, the inventory count is $0.$
+    \end{feedback}
+
+\end{problem}
+
+
+
+\begin{problem}
+    Determine whether the set of \textbf{counting numbers} or the set of \textbf{whole numbers} is the most appropriate to use.
+
+    \begin{center}
+        \textbf{Rankings in a race}: \ Identifying the top three winners in a race.
+    \end{center}
+
+    \begin{multipleChoice}
+    \choice[correct]{Counting Numbers}
+    \choice{Whole Numbers}
+    \end{multipleChoice}
+
+    \begin{feedback}
+    There is no such thing as a 0th place in a race.  The winners are 1st, 2nd and 3rd.
+    \end{feedback}
+
+\end{problem}
+
+
+\begin{problem}
+    Determine whether the set of \textbf{counting numbers} or the set of \textbf{whole numbers} is the most appropriate to use.
+
+    \begin{center}
+        \textbf{Points scored in a basketball game}: \ Tracking the total score for a team.
+    \end{center}
+
+    \begin{multipleChoice}
+    \choice{Counting Numbers}
+    \choice[correct]{Whole Numbers}
+    \end{multipleChoice}
+
+    \begin{feedback}
+    A team can be held to zero points (a shutout).
+    \end{feedback}
+
+\end{problem}
+
+
+
+
+
+
+
+\begin{problem}
+Fill in the blanks below.
+
+
+    There is no largest counting or whole number, since each set continues indefinitely.  However, the smallest counting number is \wordChoice{ \choice{0} \choice[correct]{1} } while the smallest whole number is \wordChoice{ \choice[correct]{0} \choice{1} }.
+
+
+\end{problem}
+
+
+
+\section*{Base-10 System and Place Value}
+
+We use ten unique digits: 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9 to represent numbers.  Because we use ten digits, our number system is called the \textbf{base-10 system}, also known as the \textbf{decimal system}.  In this system, the position of each digit determines its specific value based on \textbf{powers of 10}.  To count past $9$, we write the number $10$ to denote one group of ten and zero ones.  Below is a place value chart along with the powers of 10.
+
+\vspace{0.2in}
+
+%When we count past $9$, we run out of digits, so the number after $9$ is written as $10$ to denote one group of ten and zero ones.
+
+\definecolor{deepSlate}{RGB}{18,38,82} % dark, strong blue‑slate
+
+
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{} l @{\hspace{0.4in}} r @{\hspace{0.4in}} c @{}}
+\toprule
+\textbf{Place} & \textbf{Place Value} & \textbf{Power of 10} \\
+\midrule
+\textbf{\textcolor{deepSlate}{Ones*}} & \textbf{1} & $10^0$ \\
+\textbf{\textcolor{deepSlate}{Tens}} & \textbf{1}0 & $10^1$ \\
+\textbf{\textcolor{deepSlate}{Hundreds}} & \textbf{1}00 & $10^2$ \\
+\textbf{\textcolor{deepSlate}{Thousands*}} & \textbf{1},000 & $10^3$ \\
+\textbf{\textcolor{deepSlate}{Ten Thousands}} & \textbf{1}0,000 & $10^4$ \\
+\textbf{\textcolor{deepSlate}{Hundred Thousands}} & \textbf{1}00,000 & $10^5$ \\
+\textbf{\textcolor{deepSlate}{Millions*}} & \textbf{1},000,000 & $10^6$ \\
+\textbf{\textcolor{deepSlate}{Ten Millions}} & \textbf{1}0,000,000 & $10^7$ \\
+\textbf{\textcolor{deepSlate}{Hundred Millions}} & \textbf{1}00,000,000 & $10^8$ \\
+\textbf{\textcolor{deepSlate}{Billions*}} & \textbf{1},000,000,000 & $10^9$ \\
+\textbf{\textcolor{deepSlate}{Ten Billions}} & \textbf{1}0,000,000,000 & $10^{10}$ \\
+\textbf{\textcolor{deepSlate}{Hundred Billions}} & \textbf{1}00,000,000,000 & $10^{11}$ \\
+\textbf{\textcolor{deepSlate}{Trillions*}} & \textbf{1},000,000,000,000 & $10^{12}$ \\
+\bottomrule
+\end{tabular}
+
+
+\textcolor{deepSlate}{\textbf{*Period Names}}
+
+\vspace{0.2in}
+To make it easier to read and work with large numbers, we use commas to separate the digits of a number into groups called periods.  A \textbf{period} is a group of three digits or less. The periods of a number are formed by starting with the rightmost digits.  The first five \textbf{period names} are indicated by asterisks in the above table.
+
+
+\vspace{0.1in}
+The \textbf{ones period} includes ones, tens and hundreds.  The \textbf{thousands period} includes thousands, ten thousands and hundred thousands and so on.
+
+
+\vspace{0.1in}
+\begin{center}
+\begin{tikzpicture}[
+    font=\sffamily,
+    % Styling for the place-value name cards
+    placebox/.style={
+        draw=#1,
+        thick,
+        rounded corners=5pt,
+        fill=white,
+        minimum width=1.65cm,
+        minimum height=1.75cm,
+        align=center,
+        font=\footnotesize\bfseries,
+        text=black
+    },
+    % Thick, clean period banner
+    banner/.style={
+        fill=#1,
+        rounded corners=4pt,
+        minimum width=4.4cm,
+        minimum height=0.68cm,
+        font=\fontsize{10.5}{12}\selectfont\bfseries\lsstyle,
+        text=white
+    }
+]
+
+% Command to draw a single period header group
+\newcommand{\drawPeriodHeader}[6]{
+    % Soft tinted outer background container
+    \fill[#2!10, rounded corners=8pt] (#1-0.25, 0.25) rectangle (#1+5.55, 2.75);
+    \draw[#2, line width=1.1pt, rounded corners=8pt] (#1-0.25, 2.25) -- (#1-0.25, 2.75) -- (#1+5.55, 2.75) -- (#1+5.55, 2.25);
+
+    % Period Banner
+    \node[banner=#2] at (#1+2.65, 2.75) {#3};
+
+    % Three Place Name Boxes
+    \node[placebox=#2] (p1) at (#1+0.65, 1.25) {#4};
+    \node[placebox=#2] (p2) at (#1+2.65, 1.25) {#5};
+    \node[placebox=#2] (p3) at (#1+4.65, 1.25) {#6};
+
+    % Top accent caps on place name boxes
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p1.north west) rectangle (p1.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p2.north west) rectangle (p2.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p3.north west) rectangle (p3.north east);
+}
+
+% 1. THOUSANDS PERIOD (Rich Plum)
+\drawPeriodHeader{0}{richPlum}{THOUSANDS PERIOD}{Hundred\\Thousands}{Ten\\Thousands}{Thousands}
+
+% 2. ONES PERIOD (Cobalt Steel)
+\drawPeriodHeader{6.3}{cobaltSteel}{ONES PERIOD}{Hundreds}{Tens}{Ones}
+
+\end{tikzpicture}
+\end{center}
+
+\begin{problem}
+The millions period includes the following place values.
+
+\begin{selectAll}
+\choice[correct]{millions}
+\choice{hundred thousands} 
+\choice{ten thousands}
+\choice[correct]{hundred millions}
+\choice{billions}
+\choice[correct]{ten millions}
+\end{selectAll}
+
+\end{problem}
+
+
+\begin{problem}
+How many periods are in the number $25,324$?
+
+\[ \answer{2} \]
+
+\begin{center}
+\begin{tikzpicture}[
+    font=\sffamily,
+    % Styling for the top place-value name cards
+    placebox/.style={
+        draw=#1,
+        thick,
+        rounded corners=5pt,
+        fill=white,
+        minimum width=1.65cm,
+        minimum height=1.75cm,
+        align=center,
+        font=\footnotesize\bfseries,
+        text=black
+    },
+    % Styling for the bottom digit cards
+    digitbox/.style={
+        draw=#1,
+        line width=1.1pt,
+        rounded corners=6pt,
+        fill=white,
+        minimum width=1.65cm,
+        minimum height=1.85cm,
+        font=\fontsize{34}{38}\selectfont\bfseries,
+        text=deepNavy
+    },
+    % Thick, clean banner matching your reference screenshot (no white border)
+    banner/.style={
+        fill=#1,
+        rounded corners=4pt,
+        minimum width=4.4cm,
+        minimum height=0.68cm,
+        font=\fontsize{10.5}{12}\selectfont\bfseries\lsstyle,
+        text=white
+    }
+]
+
+% Command to draw a single period group
+\newcommand{\drawPeriod}[8]{
+    % Soft tinted outer background container
+    \fill[#2!10, rounded corners=8pt] (#1-0.25, 0.25) rectangle (#1+5.55, 2.75);
+    \draw[#2, line width=1.1pt, rounded corners=8pt] (#1-0.25, 2.3) -- (#1-0.25, 2.75) -- (#1+5.55, 2.75) -- (#1+5.55, 2.3);
+
+    % Period Banner
+    \node[banner=#2] at (#1+2.65, 2.75) {#3};
+
+    % Three Place Name Boxes
+    \node[placebox=#2] (p1) at (#1+0.65, 1.25) {#4};
+    \node[placebox=#2] (p2) at (#1+2.65, 1.25) {#5};
+    \node[placebox=#2] (p3) at (#1+4.65, 1.25) {#6};
+
+    % Top accent caps on place name boxes
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p1.north west) rectangle (p1.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p2.north west) rectangle (p2.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p3.north west) rectangle (p3.north east);
+
+    % First Two Digit Cards
+    \node[digitbox=#2] (d1) at (#1+0.65, -0.85) {#7};
+    \node[digitbox=#2] (d2) at (#1+2.65, -0.85) {#8};
+
+    % Top accent caps on digit cards
+    \fill[#2, rounded corners=2pt] ([yshift=-6pt]d1.north west) rectangle (d1.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-6pt]d2.north west) rectangle (d2.north east);
+}
+
+% Helper for the 3rd digit in each period
+\newcommand{\thirdDigit}[3]{
+    \node[digitbox=#2] (d3) at (#1+4.65, -0.85) {#3};
+    \fill[#2, rounded corners=2pt] ([yshift=-6pt]d3.north west) rectangle (d3.north east);
+}
+
+% 1. THOUSANDS PERIOD (Rich Plum - Hundred Thousands left blank {})
+\drawPeriod{0}{richPlum}{THOUSANDS PERIOD}{Hundred\\Thousands}{Ten\\Thousands}{Thousands}{}{2}
+\thirdDigit{0}{richPlum}{5}
+
+% Comma
+\node[font=\fontsize{34}{38}\selectfont\bfseries, text=deepNavy] at (5.8, -1.55) {,};
+
+% 2. ONES PERIOD (Cobalt Steel)
+\drawPeriod{6.3}{cobaltSteel}{ONES PERIOD}{Hundreds}{Tens}{Ones}{3}{2}
+\thirdDigit{6.3}{cobaltSteel}{4}
+
+\end{tikzpicture}
+
+%\xmalt{A place value chart for the number 25,324 organized into two color-coded periods. The Thousands Period on the left contains three columns: Hundred Thousands (left blank), Ten Thousands with the digit 2, and Thousands with the digit 5. A comma separates it from the Ones Period on the right, which contains three columns: Hundreds with the digit 3, Tens with the digit 2, and Ones with the digit 4.}
+\end{center}
+
+
+\begin{feedback}
+The number $25,324$ has two periods since the digits span from the ones period to the thousands period.
+\end{feedback}
+
+\end{problem}
+
+
+\section*{Standard and Expanded Form of a Number}
+
+When a number is written using the digits $0-9$, it is said to be in \textbf{standard form}.  The \textbf{expanded form of a number} is a sum that takes into account each digit's place value by showing how much each digit contributes to the overall value of the number.  
+
+Below is an example showing the standard and expanded form of the number 5,428. The digit $5$ is in the \textbf{thousands} place, so it contributes $5 \cdot 1000 = 5000$ to the value of the number.  The digit $4$ is in the \textbf{hundreds} place, so it contributes $4 \cdot 100 = 400$ to the value of the number.  The digit $2$ is in the \textbf{tens} place, so it contributes $2 \cdot 10 = 20$ to the value of the number.  Finally, the digit 8 is in the \textbf{ones} place, so it contributes $8\cdot 1 = 8$ to the value of the number. 
+
+\begin{align*}
+\textbf{Standard Form}  \rightarrow 5428 &= 5\cdot 1000 + 4 \cdot 100 + 2 \cdot 10 + 8 \cdot 1 \\
+     &= 5000 + 400 + 20 + 8   \leftarrow \textbf{Expanded Form} \\
+\end{align*}
+
+
+\begin{problem}
+Consider the number $73,819$.  \textbf{Do not write commas in your answers.}
+
+\begin{enumerate}
+    \item The digit $3$ is in the
+    \wordChoice{
+        \choice{hundreds}
+        \choice[correct]{thousands}
+        \choice{ten thousands}
+        \choice{hundred thousands}
+    }
+    place, so it contributes $\answer{3000}$ to the value of the number. 
+
+    \item The digit $8$ is in the
+    \wordChoice{
+        \choice{tens}
+        \choice{ones}
+        \choice[correct]{hundreds}
+        \choice{thousands}
+    }
+    place, so it contributes $\answer{800}$ to the value of the number.
+
+
+\item Write the expanded form of the number $73,819$. 
+
+\[ 73,819 = \answer{70000} + \answer{3000} + \answer{800} + \answer{10} + \answer{9} \]
+
+\end{enumerate}
+
+
+\end{problem}
+
+
+
+
+\section*{Writing a Number in Words}
+
+To write a number in words, start from left and use words to write the number in each period followed by the period name, \textbf{except for the ones period} which is omitted.
+The period name takes the place of the comma when we write a number in words.
+
+\begin{example}
+Write the number $1,368,025$ in words.
+
+\begin{explanation}
+
+One \textbf{million} three hundred sixty-eight \textbf{thousand} twenty-five.
+
+\end{explanation}
+
+\begin{remark}
+We always hyphenate two-word numbers between $21$ and $99$ (e.g., sixty-eight, twenty-five).
+\end{remark}
+
+
+\end{example}
+
+\begin{problem}
+Write the number $4,209,517$ in words by selecting the correct options below.
+
+\wordChoice{
+  \choice{Four hundred}
+  \choice[correct]{Four}
+  \choice{Forty}
+} \textbf{million}
+\wordChoice{
+  \choice{two hundred ninety}
+  \choice{twenty-nine}
+  \choice[correct]{two hundred nine}
+} \textbf{thousand}
+\wordChoice{
+  \choice[correct]{five hundred seventeen}
+  \choice{five hundred seventy}
+  \choice{fifty-one}
+}.
+
+\begin{hint}
+Break the number into groups of three digits separated by commas: $4$ (millions), $209$ (thousands), and $517$ (ones).
+\end{hint}
+\end{problem}
+
+
+\begin{problem}
+Which of the following is the correct way to write $7,042,080$ in words?
+
+\begin{multipleChoice}
+  \choice{Seven \textbf{million} four hundred twenty \textbf{thousand} eighty.}
+  \choice[correct]{Seven \textbf{million} forty-two \textbf{thousand} eighty.}
+  \choice{Seven \textbf{million} forty-two \textbf{thousand} eight hundred.}
+  \choice{Seventy \textbf{million} forty-two \textbf{thousand} eighty.}
+\end{multipleChoice}
+
+\begin{feedback}
+Notice the zeros in the hundred-thousands place ($042$) and hundreds place ($080$). We read $042$ simply as ``forty-two'' and $080$ as ``eighty.''
+\end{feedback}
+\end{problem}
+
+\begin{problem}
+Write the following number in standard form (using digits).  \textbf{Do not include commas in your answer.}
+
+\begin{center}
+Six \textbf{million} five hundred three \textbf{thousand} nineteen.
+\end{center}
+
+Standard form: $\answer{6503019}$
+
+\begin{hint}
+Write the digits in each period, then combine them.
+\begin{itemize}
+  \item Millions period: $6$
+  \item Thousands period: $503$
+  \item Ones period: $019$ (remember the zero placeholder in the hundreds place!)
+\end{itemize}
+\end{hint}
+\end{problem}
+
+
+\end{document}
+
