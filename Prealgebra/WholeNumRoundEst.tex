@@ -1,6 +1,6 @@
 \documentclass{ximera}
 
-\title{Rounding and Estimating with Whole Numbers}
+\title{Whole Numbers: Rounding and Estimating}
 \author{Kelly Stady}
 
 \begin{document}
@@ -11,51 +11,64 @@
 \end{abstract}
 \maketitle
 
-\section{Rounding Whole Numbers}
+\section*{Rounding Whole Numbers}
 
 Rounding simplifies a number to a nearby value that is easier to work with while keeping it close to the original amount.
 
-\begin{definition}[Rules for Rounding Whole Numbers]
-To round a whole number to a specific place value:
+%We round to make numbers easier to work with when we don't need an exact value.  
+
+\begin{procedure}[Rounding Whole Numbers]
+
 \begin{enumerate}
-    \item Locate the \textbf{rounding digit} in the target place value.
-    \item Look at the \textbf{test digit} immediately to its right.
-    \item If the test digit is $0, 1, 2, 3,$ or $4$, keep the rounding digit the same (\textbf{round down}).
-    \item If the test digit is $5, 6, 7, 8,$ or $9$, add $1$ to the rounding digit (\textbf{round up}).
-    \item Replace all digits to the right of the rounding digit with zeros.
+    \item Locate the digit in the place you're rounding to. This is the \textbf{rounding digit}.
+    \item Look at the digit immediately to its right.
+    \item Decide what to do with the rounding digit:
+     \begin{itemize}
+     \item If the digit to the right is less than 5, keep the rounding digit the same.
+     \item If the digit to the right is 5 or greater, add 1 to the rounding digit.
+     \end{itemize}
+    \item Replace every digit to the right of the rounding digit with 0. Digits to the left stay the same.  
+
 \end{enumerate}
-\end{definition}
+\end{procedure}
 
 \begin{example}
+
 Round $43,981$ to the nearest thousand.
+
 \begin{explanation}
-The digit in the thousands place is $3$. The test digit immediately to its right (in the hundreds place) is $9$.
-Since $9 \ge 5$, we round up by increasing the thousands digit from $3$ to $4$ and replacing all digits to the right with zeros:
+
+The rounding digit in the thousands place is $3$. The digit immediately to its right is $9$.
+Since $9$ is greater than $5$, we round up by increasing the thousands digit from $3$ to $4$ and replacing all digits to the right with zeros.
 \[
-43,981 \approx \answer[given]{44000}
+43,981 \approx \answer{44000}
 \]
+
 \end{explanation}
+
 \end{example}
 
-\begin{question}
-Round $28,462$ to the nearest hundred.
+\begin{problem}
+Round $28,462$ to the nearest hundred.  \textbf{Do not include commas in your answer.}
 \[
 28,462 \approx \answer[format=integer]{28500}
 \]
+
 \begin{hint}
 Look at the hundreds place ($4$) and check the tens digit ($6$) to its right.
 \end{hint}
 \begin{feedback}[correct]
 Great job! Since the tens digit is $6$, we round the hundreds digit up from $4$ to $5$.
 \end{feedback}
-\end{question}
+\end{problem}
 
-\begin{question}
-Round $76,379$ to the nearest ten thousand.
+\begin{problem}
+Round $76,379$ to the nearest ten thousand.  \textbf{Do not include commas in your answer.}
+
 \[
 76,379 \approx \answer[format=integer]{80000}
 \]
-\end{question}
+\end{problem}
 
 \section{Estimating with Whole Numbers}
 
@@ -65,53 +78,73 @@ Estimation allows us to quickly check whether an exact calculation is reasonable
 A common strategy to estimate sums, differences, and products is to round each number to its \textbf{highest (leftmost) place value} before performing the operation.
 \end{definition}
 
+\begin{remark}
+We can also round each number to a specific place value, such as the nearest ten, hundred or thousand.  
+\end{remark}
+
 \begin{example}
-Estimate the sum $8,412 + 1,095$ by rounding each number to the nearest thousand.
+
+Use front-end rounding to estimate the sum $8,412 + 1,095$.
+
 \begin{explanation}
-First, round each addend to the nearest thousand:
+
+First, round each number to the nearest thousand:
 \begin{align*}
 8,412 &\approx \answer[given]{8000} \\
 1,095 &\approx \answer[given]{1000}
 \end{align*}
+
 Now add the rounded values to find the estimate:
 \[
-8,000 + 1,000 = \answer[given]{9000}
+ \answer[given]{9000}
 \]
 \end{explanation}
 \end{example}
 
-\begin{exercise}
-Estimate the difference $9,184 - 5,620$ by first rounding each number to the nearest thousand.
-\begin{itemize}
-    \item $9,184$ rounds to $\answer[format=integer]{9000}$
-    \item $5,620$ rounds to $\answer[format=integer]{6000}$
-    \item Estimated difference: $\answer[format=integer]{3000}$
-\end{itemize}
-\end{exercise}
+\begin{problem}
 
-\begin{exercise}
-Estimate the product $48 \times 312$ by rounding each factor to its highest place value (nearest ten for $48$, nearest hundred for $312$).
+Use front-end rounding to estimate the difference $9,184 - 5,620.$  \textbf{Do not include commas in your answer.}
+
+\begin{explanation}
+First, round each number.
+
+\begin{align*}
+9,184 &\approx \answer{9000} \\
+5,620 &\approx \answer{6000}
+\end{align*}
+
+Now subtract the rounded values to find the estimate:
+\[
+\answer[given]{3000}
+\]
+\end{explanation}
+\end{problem}
+
+\begin{problem}
+Estimate the difference $9,184 - 5,620$ by first rounding each number to the nearest hundred.
+
+\begin{itemize}
+    \item $9,184$ rounds to $\answer[format=integer]{9200}$
+    \item $5,620$ rounds to $\answer[format=integer]{5600}$
+    \item Estimated difference: $\answer[format=integer]{3600}$
+\end{itemize}
+\end{problem}
+
+
+\begin{problem}
+Use front-end rounding to estimate the product $48 \times 312$.
+
 \begin{itemize}
     \item $48$ rounds to $\answer[format=integer]{50}$
     \item $312$ rounds to $\answer[format=integer]{300}$
     \item Estimated product: $\answer[format=integer]{15000}$
 \end{itemize}
+
 \begin{hint}
 Multiply the non-zero digits ($5 \times 3 = 15$) and attach the total number of trailing zeros ($1 + 2 = 3$ zeros).
 \end{hint}
-\end{exercise}
+\end{problem}
 
-\begin{question}
-A school orders $19$ boxes of notebooks, and each box contains $42$ notebooks. Which expression gives the best estimate for the total number of notebooks?
-\begin{multipleChoice}
-    \choice{$10 \times 40 = 400$}
-    \choice[correct]{$20 \times 40 = 800$}
-    \choice{$20 \times 50 = 1,000$}
-    \choice{$10 \times 50 = 500$}
-\end{multipleChoice}
-\begin{feedback}[correct]
-Correct! $19$ rounds up to $20$, and $42$ rounds down to $40$, giving $20 \times 40 = 800$.
-\end{feedback}
-\end{question}
+
 
 \end{document}
