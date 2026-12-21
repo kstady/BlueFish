@@ -138,7 +138,7 @@ on \textbf{powers of 10}.
 \vspace{0.2in}
 To make it easier to read and work with large numbers, we use commas to separate the digits of a number into groups called periods.  A \textbf{period} is a group of three 
 digits or less. The periods of a number are formed by starting with the rightmost digits.  The first five \textbf{period names} are indicated by asterisks in the above table.
-The \textbf{ones period} includes ones, tens and hundreds.  The \textbf{thousands period} includes thousands, ten thousands and hundred thousands and so on.
+The \textbf{ones period} includes ones, tens and hundreds.  The \textbf{thousands period} includes thousands, ten thousands and hundred thousands, and so on.
 
 
 \vspace{0.1in}
@@ -210,6 +210,72 @@ The millions period includes the following place values.
 \choice[correct]{ten millions}
 \end{selectAll}
 
+
+\begin{feedback}
+\begin{center}
+% Define very dark blue if not already in your preamble
+\definecolor{navyMidnight}{RGB}{15, 32, 67}
+
+\begin{tikzpicture}[scale=0.72, transform shape,
+    font=\sffamily,
+    % Styling for the place-value name cards
+    placebox/.style={
+        draw=#1,
+        thick,
+        rounded corners=5pt,
+        fill=white,
+        minimum width=1.65cm,
+        minimum height=1.75cm,
+        align=center,
+        font=\footnotesize\bfseries,
+        text=black
+    },
+    % Thick, clean period banner
+    banner/.style={
+        fill=#1,
+        rounded corners=4pt,
+        minimum width=4.4cm,
+        minimum height=0.68cm,
+        font=\fontsize{10.5}{12}\selectfont\bfseries\lsstyle,
+        text=white
+    }
+]
+
+% Command to draw a single period header group
+\newcommand{\drawPeriodHeader}[6]{
+    % Soft tinted outer background container
+    \fill[#2!10, rounded corners=8pt] (#1-0.25, 0.25) rectangle (#1+5.55, 2.75);
+    \draw[#2, line width=1.1pt, rounded corners=8pt] (#1-0.25, 2.25) -- (#1-0.25, 2.75) -- (#1+5.55, 2.75) -- (#1+5.55, 2.25);
+
+    % Period Banner
+    \node[banner=#2] at (#1+2.65, 2.75) {#3};
+
+    % Three Place Name Boxes
+    \node[placebox=#2] (p1) at (#1+0.65, 1.25) {#4};
+    \node[placebox=#2] (p2) at (#1+2.65, 1.25) {#5};
+    \node[placebox=#2] (p3) at (#1+4.65, 1.25) {#6};
+
+    % Top accent caps on place name boxes
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p1.north west) rectangle (p1.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p2.north west) rectangle (p2.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p3.north west) rectangle (p3.north east);
+}
+
+% 1. MILLIONS PERIOD (Very Dark Blue)
+\drawPeriodHeader{0}{navyMidnight}{MILLIONS PERIOD}{Hundred\\Millions}{Ten\\Millions}{Millions}
+
+% 2. THOUSANDS PERIOD (Rich Plum)
+\drawPeriodHeader{6.3}{richPlum}{THOUSANDS PERIOD}{Hundred\\Thousands}{Ten\\Thousands}{Thousands}
+
+% 3. ONES PERIOD (Cobalt Steel)
+\drawPeriodHeader{12.6}{cobaltSteel}{ONES PERIOD}{Hundreds}{Tens}{Ones}
+
+\end{tikzpicture}
+\xmalt{A place value chart showing the first three periods of a number. The Millions Period on the left contains three columns: Hundred Millions, Ten Millions, and Millions. The Thousands Period in the middle contains three columns: Hundred Thousands, Ten Thousands, and Thousands. The Ones Period on the right contains three columns: Hundreds, Tens, and Ones.}
+\end{center}
+
+
+\end{feedback}
 \end{problem}
 
 
@@ -408,7 +474,7 @@ Write the number $4,209,517$ in words by selecting the correct options below.
 }.
 
 \begin{hint}
-Write each three-digit group on its own, then say the period name.
+Write each three-digit group in words followed by the period name.
 \end{hint}
 \end{problem}
 
