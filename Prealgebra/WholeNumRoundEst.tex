@@ -22,14 +22,18 @@ Rounding simplifies a number to a nearby value that is easier to work with while
 \begin{enumerate}
     \item Locate the digit in the place you're rounding to. This is the \textbf{rounding digit}.
     \item Look at the digit immediately to its right.
-    \item Decide what to do with the rounding digit:
+    \item Decide what to do with the rounding digit.
      \begin{itemize}
-     \item If the digit to the right is less than 5, keep the rounding digit the same.
-     \item If the digit to the right is 5 or greater, add 1 to the rounding digit.
+     \item If the digit to its right is less than 5, keep the rounding digit the same.
+     \item If the digit to its right is 5 or greater, add 1 to the rounding digit.
      \end{itemize}
-    \item Replace every digit to the right of the rounding digit with 0. Digits to the left stay the same.  
-
+    \item Replace every digit to the right of the rounding digit with 0.   
 \end{enumerate}
+
+\begin{remark}
+    The digits to the left of the rounding digit stay the same.
+\end{remark}
+
 \end{procedure}
 
 \begin{example}
@@ -81,12 +85,14 @@ A common strategy to estimate sums, differences, and products is to round each n
 \end{definition}
 
 \begin{remark}
-We can also round each number to a specific place value, such as the nearest ten, hundred or thousand and then perform the operation.
-\end{remark}
+We can also round each number to a specific place value, such as the nearest ten, hundred or thousand and then perform the arthimetic operation.
 
 \begin{problem}
 
-Use front-end rounding to estimate the sum $8,412 + 1,095$.
+Use front-end rounding to estimate the sum.  \textbf{Do not include commas in your answers.}
+
+\[ 8412 + 1095 \] 
+
 
 \begin{itemize}
     \item $8,412$ rounds to $\answer[format=integer]{8000}$
@@ -97,18 +103,7 @@ Use front-end rounding to estimate the sum $8,412 + 1,095$.
 
 
 \begin{problem}
-Estimate the difference $9,184 - 5,620$ by first rounding each number to the nearest hundred.  \textbf{Do not include commas in your answers.}
-
-\begin{itemize}
-    \item $9,184$ rounds to $\answer[format=integer]{9200}$
-    \item $5,620$ rounds to $\answer[format=integer]{5600}$
-    \item \textbf{\textcolor{accessibleOrange}{Estimated difference:}} $\answer[format=integer]{3600}$
-\end{itemize}
-\end{problem}
-
-
-\begin{problem}
-Use front-end rounding to estimate the product $48 \times 312$.
+Use front-end rounding to estimate the product $48 \times 312$.  \textbf{Do not include commas in your answers.}
 
 \begin{itemize}
     \item $48$ rounds to $\answer[format=integer]{50}$
@@ -121,6 +116,16 @@ Multiply the non-zero digits ($5 \times 3 = 15$) and attach the total number of 
 \end{hint}
 \end{problem}
 
+
+\begin{problem}
+Estimate the difference $9184 - 5620$ by first rounding each number to the nearest hundred.  \textbf{Do not include commas in your answers.}
+
+\begin{itemize}
+    \item $9,594$ rounds to $\answer[format=integer]{9600}$
+    \item $5,620$ rounds to $\answer[format=integer]{5600}$
+    \item \textbf{\textcolor{accessibleOrange}{Estimated difference:}} $\answer[format=integer]{4000}$
+\end{itemize}
+\end{problem}
 
 
 \end{document}
