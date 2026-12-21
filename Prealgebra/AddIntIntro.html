@@ -17,6 +17,16 @@
 \newcommand {\accordion }[0]{}
 \newcommand {\ungraded }[0]{}
 \newcommand {\xmDefaultPreamble }[0]{xmPreamble.tex}
+\newcommand {\refeq }[1]{\textup {\ref {#1}}}
+\newcommand {\lparen }[0]{(}
+\newcommand {\rparen }[0]{)}
+\newcommand {\SwapAboveDisplaySkip }[0]{\noalign {\vskip -\abovedisplayskip \vskip \abovedisplayshortskip }}
+\newcommand {\vdotswithin }[1]{{\mathmakebox [\widthof {\ensuremath {{}#1{}}}][c]{{\vdots }}}}
+\newcommand {\MTFlushSpaceBelow }[0]{\\\noalign {\nobreak \vskip -\lineskip \vskip -\l_MT_shortvdotswithinadjustbelow_dim \vskip -\origjot \vskip \jot }}
+\newcommand {\crampedsubstack }[1]{\crampedsubarray {c}#1\endcrampedsubarray }
+\newcommand {\spreadlines }[1]{\setlength {\jot }{#1}\ignorespaces }
+\newcommand {\splitfrac }[2]{\genfrac {}{}{0pt}{1}{\textstyle #1\quad \hfill }{\textstyle \hfill \quad \mathstrut #2}}
+\newcommand {\splitdfrac }[2]{\genfrac {}{}{0pt}{0}{#1\quad \hfill }{\hfill \quad \mathstrut #2}}
 \newcommand {\sfdefault }[0]{phv}
 \newcommand {\familydefault }[0]{\sfdefault }
 \newcommand {\tcbpkgprefix }[0]{}
@@ -64,25 +74,20 @@
 
  
 <div class='abstract'>
-<!--  l. 17  --><p class='noindent'>You can attempt each problem as many times as needed. To check your answers, click
-on the blue box with a question mark, or use the Enter key on your keyboard. If you get
-an answer wrong, you will see a x and you can try again. <strong>Do not inlcude commas in
-your answers</strong>.
-</p>
  
 </div>
 <div class='maketitle'></div><p><a id='x1-1doc'></a><a class='ximera-label' id='xim_AddIntroActivity'></a>
 </p><h3 class='likesectionHead' id='the-set-of-integers'><a id='x1-1000'></a>The Set of Integers</h3>
-<!--  l. 25  --><p class='noindent'>In this lesson, you will learn how to add numbers that belong to the set of integers. The
+<!--  l. 22  --><p class='noindent'>In this lesson, you will learn how to add numbers that belong to the set of integers. The
 set of <strong>integers</strong> consists of the whole numbers along with the negative counting
 numbers.
 </p>
 <div class='flushleft'>
-<!--  l. 27  --><p class='noindent'> 
+<!--  l. 24  --><p class='noindent'> 
                         <span class='mathjax-inline'>\(\begin{aligned} &amp; \textrm {Counting Numbers:} \ \{1, 2, 3, \dots \} \\[1.8ex] &amp; \textrm {Whole Numbers:} \ \{0, 1, 2, 3, \dots \} \\[1.8ex] &amp; \textrm {Integers:} \ \{ \ldots , -3, -2, -1, 0, 1, 2, 3, \ldots \} \\ &amp; \\ \end{aligned} \)</span></p></div>
-<!--  l. 38  -->
+<!--  l. 35  -->
 <h3 class='likesectionHead' id='extra-insight-false-numbers'><a id='x1-2000'></a>Extra Insight: False Numbers</h3>
-<!--  l. 40  --><p class='noindent'>Although negative numbers were understood in China more than 2000 years ago and
+<!--  l. 37  --><p class='noindent'>Although negative numbers were understood in China more than 2000 years ago and
 later in India, they were not immediately accepted in Europe. For many centuries,
 European mathematicians were uncomfortable with the idea of numbers less than zero
 and sometimes referred to them as false or absurd numbers. However, during the 16th
@@ -93,16 +98,16 @@ temperatures below zero and elevations below sea level.
                                                                   
 
                                                                   
-</p><!--  l. 46  -->
+</p><!--  l. 43  -->
 <h3 class='likesectionHead' id='adding-integers'><a id='x1-3000'></a>Adding Integers</h3>
-<!--  l. 48  --><p class='noindent'>To understand how to add integers, we will begin with the Chinese Red-Black Rule and
+<!--  l. 45  --><p class='noindent'>To understand how to add integers, we will begin with the Chinese Red-Black Rule and
 then a number line to visualize addition. Then we will use the concepts of assets and
 debts to understand addition in a real-world context. These approaches will lead us to
 two rules: one for adding integers with the different signs and another for adding integers
 with the same signs.
-</p><!--  l. 52  -->
+</p><!--  l. 49  -->
 <h4 class='likesubsectionHead' id='the-redblack-rule'><a id='x1-4000'></a>The Red-Black Rule</h4>
-<!--  l. 54  --><p class='noindent'>Negative numbers were first used systematically in ancient China. In <em>The Nine Chapters
+<!--  l. 51  --><p class='noindent'>Negative numbers were first used systematically in ancient China. In <em>The Nine Chapters
 on the Mathematical Art</em> (written between about 200 BC and 100 AD), Chinese
 mathematicians used counting rods to represent numbers. Red rods were used for
 positive numbers and black rods for negative numbers. For example, the number 3 was
@@ -110,7 +115,7 @@ represented by three red rods and the number <span class='mathjax-inline'>\(-2\)
 These rods were used as a calculator of sorts for financial transactions involving profits
 and losses and to solve simple equations. The Red-Black Rule is described
 below.
-</p><!--  l. 59  -->
+</p><!--  l. 56  -->
 <ol class='enumerate1'>
 <li class='enumerate' id='x1-4002x1'>A red rod represents <span class='mathjax-inline'>\(1\)</span> and a black rod <span class='mathjax-inline'>\(-1.\)</span>
 </li>
@@ -124,25 +129,25 @@ rods and remove them.
                                                                   
 </li>
 <li class='enumerate' id='x1-4008x4'>The total is what remains.</li></ol>
-<!--  l. 69  --><p class='noindent'>Since red and black can be difficult for some people to distinguish, we will use <span style='color:#B34700;'><strong>orange
+<!--  l. 66  --><p class='noindent'>Since red and black can be difficult for some people to distinguish, we will use <span style='color:#B34700;'><strong>orange
 rods</strong></span> to represent <span style='color:#B34700;'><strong>positive numbers (+)</strong></span> and <span style='color:#3B5E91;'><strong>blue rods</strong></span> to represent <span style='color:#3B5E91;'><strong>negative numbers
 (–)</strong></span>. We will now refer to this rule as the Orange-Blue Rule.
 </p>
 <div class='theorem-like problem-environment example' id='problem1' titletext=' example'><a id='x1-4009r1'></a>
-<!--  l. 77  --><p class='noindent'>Use the Orange-Blue Rule to find the sum <span class='mathjax-inline'>\(-5+3.\)</span>
+<!--  l. 74  --><p class='noindent'>Use the Orange-Blue Rule to find the sum <span class='mathjax-inline'>\(-5+3.\)</span>
 </p>
 <div class='theorem-like problem-environment explanation' id='problem2' titletext=' explanation'><a id='x1-4010r2'></a>
-<!--  l. 81  --><p class='noindent'>We begin with <span style='color:#3B5E91;'><strong>five blue rods</strong></span> to represent the number <span class='mathjax-inline'>\(-5\)</span> and <span style='color:#B34700;'><strong>three orange rods</strong></span> to
+<!--  l. 78  --><p class='noindent'>We begin with <span style='color:#3B5E91;'><strong>five blue rods</strong></span> to represent the number <span class='mathjax-inline'>\(-5\)</span> and <span style='color:#B34700;'><strong>three orange rods</strong></span> to
 represent the number <span class='mathjax-inline'>\(3.\)</span>
 </p>
 <div class='center'>
-<!--  l. 84  --><!--  l. 85  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-74974821cc4f14398ce660e1024599ff.svg' /> </p><details><summary>Show Alt Text</summary> The “Setup“ section showing five blue vertical bars
+<!--  l. 81  --><!--  l. 82  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-74974821cc4f14398ce660e1024599ff.svg' /> </p><details><summary>Show Alt Text</summary> The “Setup“ section showing five blue vertical bars
 representing negative 5 and below them are three orange vertical bars representing 3.
 </details></div>
-<!--  l. 117  --><p class='noindent'>Next, we remove all pairs of orange and blue rods. The sum is what remains.
+<!--  l. 114  --><p class='noindent'>Next, we remove all pairs of orange and blue rods. The sum is what remains.
 </p>
 <div class='center'>
-<!--  l. 119  --><!--  l. 120  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-d861448ec73275061be63d780778c1ef.svg' /> </p><details><summary>Show Alt Text</summary> A diagram
+<!--  l. 116  --><!--  l. 117  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-d861448ec73275061be63d780778c1ef.svg' /> </p><details><summary>Show Alt Text</summary> A diagram
 modeling the addition of a negative number and a positve number using vertical
 color-coded rods. In the “Setup” section, on the left, five blue bars represent negative 5
 and below are three orange bars representing 3. In the “Remove Pairs” section, in the
@@ -151,30 +156,30 @@ dashed box to show they cancel each other out, leaving two blue bars outside the
 black arrow points to “Sum” section which shows the two remaining blue bars.
 </details>
 </div>
-<!--  l. 193  --><p class='noindent'>Count the number of bars that remain to find the sum. Remember to use the correct
+<!--  l. 190  --><p class='noindent'>Count the number of bars that remain to find the sum. Remember to use the correct
 sign.
-</p><!--  l. 195  --><p class='noindent'><span class='mathjax-inline'>\(-5 + 3 = \answer {-2}\)</span>
+</p><!--  l. 192  --><p class='noindent'><span class='mathjax-inline'>\(-5 + 3 = \answer {-2}\)</span>
 </p>
 </div>
 </div>
 <div class='theorem-like problem-environment example' id='problem3' titletext=' example'><a id='x1-4011r3'></a>
-<!--  l. 205  --><p class='noindent'>Use the Orange-Blue Rule to find the sum <span class='mathjax-inline'>\(-4+(-3).\)</span>
+<!--  l. 202  --><p class='noindent'>Use the Orange-Blue Rule to find the sum <span class='mathjax-inline'>\(-4+(-3).\)</span>
 </p>
 <div class='theorem-like problem-environment explanation' id='problem4' titletext=' explanation'><a id='x1-4012r4'></a>
-<!--  l. 209  --><p class='noindent'>We begin with <span style='color:#3B5E91;'><strong>four blue rods</strong></span> to represent the number <span class='mathjax-inline'>\(-4\)</span> and <span style='color:#3B5E91;'><strong>three blue rods</strong></span> to represent
+<!--  l. 206  --><p class='noindent'>We begin with <span style='color:#3B5E91;'><strong>four blue rods</strong></span> to represent the number <span class='mathjax-inline'>\(-4\)</span> and <span style='color:#3B5E91;'><strong>three blue rods</strong></span> to represent
 the number <span class='mathjax-inline'>\(-3.\)</span>
 </p>
 <div class='center'>
-<!--  l. 213  --><!--  l. 214  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-f2fe5fc10d72475934e926c8c8fd5b2e.svg' /> </p><details><summary>Show Alt Text</summary> The “Setup” section showing four blue vertical bars representing
+<!--  l. 210  --><!--  l. 211  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-f2fe5fc10d72475934e926c8c8fd5b2e.svg' /> </p><details><summary>Show Alt Text</summary> The “Setup” section showing four blue vertical bars representing
 negative 4 and below them are three blue vertical bars representing negative 3.
 </details></div>
                                                                   
 
                                                                   
-<!--  l. 236  --><p class='noindent'>Since we started with only blue rods, there are no orange-blue pairs to remove.
+<!--  l. 233  --><p class='noindent'>Since we started with only blue rods, there are no orange-blue pairs to remove.
 </p>
 <div class='center'>
-<!--  l. 238  --><!--  l. 239  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-793c4f9ff947028aa78ac82a8437b43e.svg' /> </p><details><summary>Show Alt Text</summary> A
+<!--  l. 235  --><!--  l. 236  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-793c4f9ff947028aa78ac82a8437b43e.svg' /> </p><details><summary>Show Alt Text</summary> A
 diagram modeling the addition of two negative numbers using vertical color-coded rods.
 In the “Setup” section, on the left, there are four blue bars representing negative 4
 and below are three blue bars representing negative 3. The “Remove Pairs”
@@ -182,16 +187,16 @@ section, in the middle, is the same as the “Setup” section. A caption below 
 rods reads “No Pairs to Remove!” because all rods are the same color. A black
 arrow points to the “Sum” section, which shows all seven blue rods together.
 </details></div>
-<!--  l. 296  --><p class='noindent'>Count the number of bars that remain to find the sum. Remember to use the correct
+<!--  l. 293  --><p class='noindent'>Count the number of bars that remain to find the sum. Remember to use the correct
 sign.
-</p><!--  l. 298  --><p class='noindent'><span class='mathjax-inline'>\(-4 + (-3) = \answer {-7}\)</span>
+</p><!--  l. 295  --><p class='noindent'><span class='mathjax-inline'>\(-4 + (-3) = \answer {-7}\)</span>
 </p>
 </div>
 </div>
 <div class='problem-environment problem' id='problem5' numbered=' ' role='article' titletext=' Problem'>  Use the Orange-Blue Rule to find the sum <span class='mathjax-inline'>\(-2+6.\)</span> The problem has been started for you
 below.
 <div class='center'>
-<!--  l. 307  --><!--  l. 309  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-73dd21e63a5b1ee2f2d0d02d4f04fed3.svg' />
+<!--  l. 304  --><!--  l. 306  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-73dd21e63a5b1ee2f2d0d02d4f04fed3.svg' />
                                                                   
 
                                                                   
@@ -202,34 +207,34 @@ blue vertical bars representing negative 2 and six orange rods representing 6.
 The “Remove Pairs” section, on the right, is the same as the “Setup” section.
 </details>
 </div>
-<!--  l. 354  --><p class='noindent'>After you remove the pairs, count the number of bars that remain to find the sum.
+<!--  l. 351  --><p class='noindent'>After you remove the pairs, count the number of bars that remain to find the sum.
 Remember to use the correct sign.
-</p><!--  l. 356  --><p class='noindent'><span class='mathjax-inline'>\(-2 + 6 = \answer {4} \)</span>
+</p><!--  l. 353  --><p class='noindent'><span class='mathjax-inline'>\(-2 + 6 = \answer {4} \)</span>
 </p>
 </div>
-<!--  l. 360  --><p class='noindent'>The use of colors in the Orange-Blue Rule is not necessary. Below, the first example has
+<!--  l. 357  --><p class='noindent'>The use of colors in the Orange-Blue Rule is not necessary. Below, the first example has
 been redone using a plus sign (<span class='mathjax-inline'>\(+\)</span>) for positive <span class='mathjax-inline'>\(1\)</span> and a minus sign (<span class='mathjax-inline'>\(-\)</span>) for <span class='mathjax-inline'>\(-1.\)</span> You can also use
 things like different colored poker chips or pennies and dimes. Try modifying
 the rule, using your own way to represent positive and negative numbers. Be
 creative!
 </p>
 <div class='theorem-like problem-environment example' id='problem6' titletext=' example'><a id='x1-4013r5'></a>
-<!--  l. 368  --><p class='noindent'>Find the sum <span class='mathjax-inline'>\(-5+3\)</span> using a plus sign <span class='mathjax-inline'>\((+)\)</span> for <span class='mathjax-inline'>\(1\)</span> and a minus sign <span class='mathjax-inline'>\((-)\)</span> for <span class='mathjax-inline'>\(-1.\)</span>
+<!--  l. 365  --><p class='noindent'>Find the sum <span class='mathjax-inline'>\(-5+3\)</span> using a plus sign <span class='mathjax-inline'>\((+)\)</span> for <span class='mathjax-inline'>\(1\)</span> and a minus sign <span class='mathjax-inline'>\((-)\)</span> for <span class='mathjax-inline'>\(-1.\)</span>
 </p>
 <div class='theorem-like problem-environment explanation' id='problem7' titletext=' explanation'><a id='x1-4014r6'></a>
-<!--  l. 372  --><p class='noindent'>We begin with <strong>five minus signs</strong> <span class='mathjax-inline'>\((-)\)</span> to represent the number <span class='mathjax-inline'>\(-5\)</span> and <strong>three plus signs</strong> <span class='mathjax-inline'>\((+)\)</span> to
+<!--  l. 369  --><p class='noindent'>We begin with <strong>five minus signs</strong> <span class='mathjax-inline'>\((-)\)</span> to represent the number <span class='mathjax-inline'>\(-5\)</span> and <strong>three plus signs</strong> <span class='mathjax-inline'>\((+)\)</span> to
 represent the number <span class='mathjax-inline'>\(3.\)</span>
 </p>
 <div class='center'>
-<!--  l. 376  --><!--  l. 377  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-4ceb68682eaaea9675373a6ab6a6de15.svg' /> </p><details><summary>Show Alt Text</summary> The ‘Setup’ showing five minus signs to represent <span class='mathjax-inline'>\(-5\)</span> and
+<!--  l. 373  --><!--  l. 374  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-b5af659a6ef5eb1d929bb4489ab99694.svg' /> </p><details><summary>Show Alt Text</summary> The ‘Setup’ showing five minus signs to represent <span class='mathjax-inline'>\(-5\)</span> and
 below three plus signs represent <span class='mathjax-inline'>\(3.\)</span>  </details></div>
-<!--  l. 395  --><p class='noindent'>Next, we remove all plus-minus pairs. The sum is what remains.
+<!--  l. 392  --><p class='noindent'>Next, we remove all plus-minus pairs. The sum is what remains.
 </p>
                                                                   
 
                                                                   
 <div class='center'>
-<!--  l. 397  --><!--  l. 398  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-7125de264fbcc57792c2c67076bc6e9f.svg' /> </p><details><summary>Show Alt Text</summary> A
+<!--  l. 394  --><!--  l. 395  --><p class='noindent'><img alt='[Picture]' src='AddIntIntro.online-0d8931f4faf06532c3793323714ba3c8.svg' /> </p><details><summary>Show Alt Text</summary> A
 diagram modeling the addition of a negative number and a positive number using plus
 and minus signs. In the “Setup” section, on the left, five minus signs represent negative 5
 and below them three plus signs represent 3. In the “Remove Pairs” section, in the
@@ -237,11 +242,11 @@ middle, three minus signs and three plus signs are grouped inside a dashed box t
 show that they cancel. Two minus signs remain outside the box. A black arrow
 points to the “Sum” section which shows two minus signs labeled negative 2.
 </details></div>
-<!--  l. 460  --><p class='noindent'><span class='mathjax-inline'>\(-5 +3 = -2 \)</span>
+<!--  l. 457  --><p class='noindent'><span class='mathjax-inline'>\(-5 +3 = -2 \)</span>
 </p>
 </div>
 </div>
-<!--  l. 466  --><p class='noindent'>Although this modified rule isn’t overly creative, it makes the answer quite clear.
+<!--  l. 463  --><p class='noindent'>Although this modified rule isn’t overly creative, it makes the answer quite clear.
 </p>
 </body> 
  
