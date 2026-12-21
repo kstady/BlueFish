@@ -106,9 +106,9 @@ counting number} is \wordChoice{ \choice{0} \choice[correct]{1} } while the \tex
 We use ten unique digits: 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9 to represent numbers. Because we use ten digits, this system is called the \textbf{base-10 system}, 
 which is also known as the \textbf{decimal system}. In this system, the digits of a whole number are arranged in a specific order to indicate how many groups 
 of ones, tens, hundreds, thousands, etc. are present in the number. The rightmost digit represents the number of ones, the next digit to the left represents 
-the number of tens and so on. For example, a two-digit number like $23$ represents two tens and three ones. A three-digit number like $456$ 
-represents four hundreds, five tens and six ones.  In the table below, you can see that the position of a digit determines its specific value based 
-on \textbf{powers of 10}.  
+the number of tens, the next digit to the left represents the number of hundreds, and so on. For example, a two-digit number like $23$ 
+represents two tens and three ones. A three-digit number like $456$ represents four hundreds, five tens and six ones.  In the table below, 
+you can see that the position of a digit determines its specific value based on \textbf{powers of 10}.  
 
 \vspace{0.2in}
 \definecolor{deepSlate}{RGB}{18,38,82} % dark, strong blue‑slate
@@ -141,82 +141,11 @@ digits or less. The periods of a number are formed by starting with the rightmos
 The \textbf{ones period} includes ones, tens and hundreds.  The \textbf{thousands period} includes thousands, ten thousands and hundred thousands, and so on.
 
 
-\vspace{0.1in}
-\begin{center}
-\begin{tikzpicture}[
-    font=\sffamily,
-    % Styling for the place-value name cards
-    placebox/.style={
-        draw=#1,
-        thick,
-        rounded corners=5pt,
-        fill=white,
-        minimum width=1.65cm,
-        minimum height=1.75cm,
-        align=center,
-        font=\footnotesize\bfseries,
-        text=black
-    },
-    % Thick, clean period banner
-    banner/.style={
-        fill=#1,
-        rounded corners=4pt,
-        minimum width=4.4cm,
-        minimum height=0.68cm,
-        font=\fontsize{10.5}{12}\selectfont\bfseries\lsstyle,
-        text=white
-    }
-]
-
-% Command to draw a single period header group
-\newcommand{\drawPeriodHeader}[6]{
-    % Soft tinted outer background container
-    \fill[#2!10, rounded corners=8pt] (#1-0.25, 0.25) rectangle (#1+5.55, 2.75);
-    \draw[#2, line width=1.1pt, rounded corners=8pt] (#1-0.25, 2.25) -- (#1-0.25, 2.75) -- (#1+5.55, 2.75) -- (#1+5.55, 2.25);
-
-    % Period Banner
-    \node[banner=#2] at (#1+2.65, 2.75) {#3};
-
-    % Three Place Name Boxes
-    \node[placebox=#2] (p1) at (#1+0.65, 1.25) {#4};
-    \node[placebox=#2] (p2) at (#1+2.65, 1.25) {#5};
-    \node[placebox=#2] (p3) at (#1+4.65, 1.25) {#6};
-
-    % Top accent caps on place name boxes
-    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p1.north west) rectangle (p1.north east);
-    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p2.north west) rectangle (p2.north east);
-    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p3.north west) rectangle (p3.north east);
-}
-
-% 1. THOUSANDS PERIOD (Rich Plum)
-\drawPeriodHeader{0}{richPlum}{THOUSANDS PERIOD}{Hundred\\Thousands}{Ten\\Thousands}{Thousands}
-
-% 2. ONES PERIOD (Cobalt Steel)
-\drawPeriodHeader{6.3}{cobaltSteel}{ONES PERIOD}{Hundreds}{Tens}{Ones}
-
-\end{tikzpicture}
-\xmalt{A place value chart showing the first two periods of a number. The Thousands Period on the left contains three columns: Hundred Thousands, Ten Thousands, and Thousands. The Ones Period on the right contains three columns: Hundreds, Tens, and Ones.}
-\end{center}
-
-\begin{problem}
-The millions period includes the following place values.
-
-\begin{selectAll}
-\choice[correct]{millions}
-\choice{hundred thousands} 
-\choice{ten thousands}
-\choice[correct]{hundred millions}
-\choice{billions}
-\choice[correct]{ten millions}
-\end{selectAll}
-
-
-\begin{feedback}[correct]
 \begin{center}
 % Define very dark blue if not already in your preamble
 \definecolor{navyMidnight}{RGB}{15, 32, 67}
 
-\begin{tikzpicture}[scale=0.72, transform shape,
+\begin{tikzpicture}[scale=0.78, transform shape,
     font=\sffamily,
     % Styling for the place-value name cards
     placebox/.style={
@@ -275,7 +204,19 @@ The millions period includes the following place values.
 \end{center}
 
 
-\end{feedback}
+
+\begin{problem}
+The billions period includes the following place values.
+
+\begin{selectAll}
+\choice[correct]{billions}
+\choice{hundred millions} 
+\choice{ten millions}
+\choice[correct]{hundred billions}
+\choice{millions}
+\choice[correct]{ten billions}
+\end{selectAll}
+
 \end{problem}
 
 
