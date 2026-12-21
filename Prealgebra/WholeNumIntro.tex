@@ -145,7 +145,7 @@ The \textbf{ones period} includes ones, tens and hundreds.  The \textbf{thousand
 % Define very dark blue if not already in your preamble
 \definecolor{navyMidnight}{RGB}{15, 32, 67}
 
-\begin{tikzpicture}[scale=0.78, transform shape,
+\begin{tikzpicture}[scale=0.82, transform shape,
     font=\sffamily,
     % Styling for the place-value name cards
     placebox/.style={
@@ -216,6 +216,66 @@ The billions period includes the following place values.
 \choice{millions}
 \choice[correct]{ten billions}
 \end{selectAll}
+
+
+\begin{feedback}[correct]
+    \vspace{0.1in}
+\begin{center}
+% Define the dark burnt orange color (can also be placed in your preamble)
+\definecolor{darkBurntOrange}{HTML}{B34700}
+
+\begin{tikzpicture}[
+    font=\sffamily,
+    % Styling for the place-value name cards
+    placebox/.style={
+        draw=#1,
+        thick,
+        rounded corners=5pt,
+        fill=white,
+        minimum width=1.65cm,
+        minimum height=1.75cm,
+        align=center,
+        font=\footnotesize\bfseries,
+        text=black
+    },
+    % Thick, clean period banner
+    banner/.style={
+        fill=#1,
+        rounded corners=4pt,
+        minimum width=4.4cm,
+        minimum height=0.68cm,
+        font=\fontsize{10.5}{12}\selectfont\bfseries\lsstyle,
+        text=white
+    }
+]
+
+% Command to draw a single period header group
+\newcommand{\drawPeriodHeader}[6]{
+    % Soft tinted outer background container
+    \fill[#2!10, rounded corners=8pt] (#1-0.25, 0.25) rectangle (#1+5.55, 2.75);
+    \draw[#2, line width=1.1pt, rounded corners=8pt] (#1-0.25, 2.25) -- (#1-0.25, 2.75) -- (#1+5.55, 2.75) -- (#1+5.55, 2.25);
+
+    % Period Banner
+    \node[banner=#2] at (#1+2.65, 2.75) {#3};
+
+    % Three Place Name Boxes
+    \node[placebox=#2] (p1) at (#1+0.65, 1.25) {#4};
+    \node[placebox=#2] (p2) at (#1+2.65, 1.25) {#5};
+    \node[placebox=#2] (p3) at (#1+4.65, 1.25) {#6};
+
+    % Top accent caps on place name boxes
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p1.north west) rectangle (p1.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p2.north west) rectangle (p2.north east);
+    \fill[#2, rounded corners=2pt] ([yshift=-4pt]p3.north west) rectangle (p3.north east);
+}
+
+% BILLIONS PERIOD (Dark Burnt Orange)
+\drawPeriodHeader{0}{darkBurntOrange}{BILLIONS PERIOD}{Hundred\\Billions}{Ten\\Billions}{Billions}
+
+\end{tikzpicture}
+\xmalt{A place value chart showing the Billions Period, containing three columns from left to right: Hundred Billions, Ten Billions, and Billions.}
+\end{center}
+\end{feedback}
 
 \end{problem}
 
