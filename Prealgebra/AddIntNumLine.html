@@ -17,6 +17,8 @@
 \newcommand {\accordion }[0]{}
 \newcommand {\ungraded }[0]{}
 \newcommand {\xmDefaultPreamble }[0]{xmPreamble.tex}
+\newcommand {\sfdefault }[0]{phv}
+\newcommand {\familydefault }[0]{\sfdefault }
 \newcommand {\tcbpkgprefix }[0]{}
 \newcommand {\DeclareMicrotypeVariants }[1]{}
 \newcommand {\DeclareMicrotypeAlias }[2]{}
@@ -32,10 +34,6 @@
 \newcommand {\lsstyle }[0]{}
 \newcommand {\lslig }[1]{#1}
 \newcommand {\xmDefaultPrintstyle }[0]{xmPrintstyle.sty}
-\newcommand {\luastring }[1]{"\luatexluaescapestring {#1}"}
-\newcommand {\luastringO }[1]{\luastring {\unexpanded \expandafter {#1}}}
-\newcommand {\luastringN }[1]{\luastring {\unexpanded {#1}}}
-\newcommand {\RestoreMathJaxEnvironment }[1]{\expandafter \let \csname #1\expandafter \endcsname \csname mathjax-#1\endcsname \expandafter \let \csname end#1\expandafter \endcsname \csname mathjax-end#1\endcsname }
 \newcommand {\maketitle }[0]{}
 \newcommand {\problem }[0]{ }
 \newcommand {\exercise }[0]{ }
@@ -79,61 +77,61 @@
 </li>
 <li class='enumerate' id='x1-1005x2'>If the second number is <strong>positive</strong>, move to the <strong>right</strong> that many units.
 </li>
-<li class='enumerate' id='x1-1007x3'>If the second number is <strong>negative</strong>, take the absolute value of the number
-and move to the <strong>left</strong> that many units.</li></ol>
+<li class='enumerate' id='x1-1007x3'>If the second number is <strong>negative</strong>, take the absolute value of the number and
+move to the <strong>left</strong> that many units.</li></ol>
 </div>
 <div class='theorem-like problem-environment example' id='problem2' titletext=' example'><a id='x1-1008r2'></a>
 <!--  l. 43  --><p class='noindent'>Use a numberline to find the sum <span class='mathjax-inline'>\(3+7.\)</span>
 </p>
 <div class='theorem-like problem-environment explanation' id='problem3' titletext=' explanation'><a id='x1-1009r3'></a>
-<!--  l. 47  --><p class='noindent'>Start at <span class='mathjax-inline'>\(3,\)</span> then move <span class='mathjax-inline'>\(7\)</span> units to the <strong>right</strong>. Movement is to the right, since a <strong>positive</strong>
-number is added to <span class='mathjax-inline'>\(3.\)</span>
+<!--  l. 47  --><p class='noindent'>Start at <span class='mathjax-inline'>\(3,\)</span> then move <span class='mathjax-inline'>\(7\)</span> units to the <strong>right</strong>. Movement is to the right, since a <strong>positive</strong> number
+is added to <span class='mathjax-inline'>\(3.\)</span>
 </p>
                                                                   
 
                                                                   
 <div class='center'>
-<!--  l. 51  --><!--  l. 52  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-1e5f3226d04210bcb773b20e8e60d8db.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal number line from negative 5 to 10, with tick marks and labels for each
-integer. There is a solid black dot at 3. The word “Start” is written below the
-number 3 in green. A series of connected, blue arches move rightward from 3, landing
-on each integer until stopping with a right-pointing arrow at 10. The word “Stop” is
-written below the number 10 in orange. The equation ”3 plus 7 equals 10” is
-displayed centered above the arches. </details>
+<!--  l. 51  --><!--  l. 52  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-ef97b129770cac7300eebdb45d293623.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal number line from negative 5 to 10, with tick marks and labels for each integer.
+There is a solid black dot at 3. The word “Start” is written below the number 3 in green. A
+series of connected, blue arches move rightward from 3, landing on each integer until
+stopping with a right-pointing arrow at 10. The word “Stop” is written below the number 10
+in orange. The equation ”3 plus 7 equals 10” is displayed centered above the arches.
+</details>
 </div>
 </div> </div>
 <div class='theorem-like problem-environment example' id='problem4' titletext=' example'><a id='x1-1010r4'></a>
 <!--  l. 73  --><p class='noindent'>Use a numberline to find the sum <span class='mathjax-inline'>\(3+(-7).\)</span>
 </p>
 <div class='theorem-like problem-environment explanation' id='problem5' titletext=' explanation'><a id='x1-1011r5'></a>
-<!--  l. 77  --><p class='noindent'>Start at <span class='mathjax-inline'>\(3\)</span> then move <span class='mathjax-inline'>\(|-7| = 7\)</span> units to the <strong>left</strong>. Movement is to the left, since a <strong>negative</strong>
-number is added to <span class='mathjax-inline'>\(3.\)</span>
+<!--  l. 77  --><p class='noindent'>Start at <span class='mathjax-inline'>\(3\)</span> then move <span class='mathjax-inline'>\(|-7| = 7\)</span> units to the <strong>left</strong>. Movement is to the left, since a <strong>negative</strong> number is
+added to <span class='mathjax-inline'>\(3.\)</span>
 </p>
 <div class='center'>
-<!--  l. 82  --><!--  l. 83  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-a76605b7aa213961d79f02f2508501e5.svg' />
+<!--  l. 82  --><!--  l. 83  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-93712455598ace00df485359ac9b6bdb.svg' />
 </p>
                                                                   
 
                                                                   
 <details><summary>Show Alt Text</summary> Horizontal number line from negative 5 to 10, with tick marks and labels for each
 integer. There is a solid black dot at 3. The word “Start” is written below the
-number 3 in green. A series of connected, blue arches move leftward from 3, landing
-on each integer until stopping with a left-pointing arrow at negative 4. The word
-“Stop” is written below the number negative 4 in orange. The equation “3
+number 3 in green. A series of connected, blue arches move leftward from 3,
+landing on each integer until stopping with a left-pointing arrow at negative 4. The
+word “Stop” is written below the number negative 4 in orange. The equation “3
 plus negative 7 equals negative 4” is displayed centered above the arches.
 </details></div>
 </div> </div>
 <div class='problem-environment problem' id='problem6' numbered=' ' role='article' titletext=' Problem'>  Add using the number line shown below.
 <div class='mathjax-block'>\[ -2 + 3 = \answer {1}\]</div>
 <div class='center'>
-<!--  l. 110  --><!--  l. 111  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-4aa99977e37d8b14ef01aec5e85d7a22.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal
+<!--  l. 110  --><!--  l. 111  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-f9767626dbb252b006df1a1f7bf4b08d.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal
 number line from <span class='mathjax-inline'>\(-5\)</span> to 5, with tick marks and labels for each integer. </details></div>
 </div>
 <div class='problem-environment problem' id='problem7' numbered=' ' role='article' titletext=' Problem'>  Add using the number line shown below.
 <div class='mathjax-block'>\[ -12 + (-3) = \answer {-15} \]</div>
 <div class='center'>
-<!--  l. 127  --><!--  l. 128  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-36eae64f768ddec56bec8a7d861a2608.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal
-number line from negative 18 to negative 8, with tick marks and labels for each
-integer spanning the full width. </details></div>
+<!--  l. 127  --><!--  l. 128  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-dcc827cb2f81f2c3e4b269d48ff9c48f.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal
+number line from negative 18 to negative 8, with tick marks and labels for each integer
+spanning the full width. </details></div>
 </div>
 <div class='problem-environment problem' id='problem8' numbered=' ' role='article' titletext=' Problem'>  Add using the number line shown below.
 <div class='mathjax-block'>\[ -1 + 4 =\answer {3} \]</div>
@@ -141,17 +139,17 @@ integer spanning the full width. </details></div>
 
                                                                   
 <div class='center'>
-<!--  l. 148  --><!--  l. 149  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-a58dc8f4d3de3d8fbe89ecd42fdd748b.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal
+<!--  l. 148  --><!--  l. 149  --><p class='noindent'><img alt='[Picture]' src='AddIntNumLine.online-b6a726eb9d17e6a58076a380d54cc4fa.svg' /> </p><details><summary>Show Alt Text</summary> Horizontal
 number line from negative 5 to 5, with tick marks and labels for each integer.
 </details></div>
 </div>
-<div class='problem-environment problem' id='problem9' numbered=' ' role='article' titletext=' Problem'>  Does the answer to the previous problem change if you switch the order of the
-numbers and find the value of <span class='mathjax-inline'>\(4 + (-1)?\)</span>
+<div class='problem-environment problem' id='problem9' numbered=' ' role='article' titletext=' Problem'> Does the answer to the previous problem change if you switch the order of the numbers
+and find the value of <span class='mathjax-inline'>\(4 + (-1)?\)</span>
 <div class='multiple-choice' id='problem10' titletext=' Multiple Choice'><span class='choice correct ' id='choice1'>No </span><span class='choice  ' id='choice2'>Yes</span> </div>
-<div class='feedback' data-feedback='correct' id='feedback11' titletext=' Feedback (correct)'> That’s right, the answer does NOT change! This is due to a property of addition
-called the Commutative Property. The <strong>Commutative Property of Addition</strong>
-states that numbers can be added in any order and the result will be the same.
-Therefore, <span class='mathjax-inline'>\(-1 + 4 = 4 + (-1).\)</span> </div>
+<div class='feedback' data-feedback='correct' id='feedback11' titletext=' Feedback (correct)'> That’s right, the answer does NOT change! This is due to a property of addition called
+the Commutative Property. The <strong>Commutative Property of Addition</strong> states that
+numbers can be added in any order and the result will be the same. Therefore, <span class='mathjax-inline'>\(-1 + 4 = 4 + (-1).\)</span>
+</div>
 </div>
 </body> 
  

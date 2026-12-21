@@ -17,6 +17,8 @@
 \newcommand {\accordion }[0]{}
 \newcommand {\ungraded }[0]{}
 \newcommand {\xmDefaultPreamble }[0]{xmPreamble.tex}
+\newcommand {\sfdefault }[0]{phv}
+\newcommand {\familydefault }[0]{\sfdefault }
 \newcommand {\tcbpkgprefix }[0]{}
 \newcommand {\DeclareMicrotypeVariants }[1]{}
 \newcommand {\DeclareMicrotypeAlias }[2]{}
@@ -32,10 +34,6 @@
 \newcommand {\lsstyle }[0]{}
 \newcommand {\lslig }[1]{#1}
 \newcommand {\xmDefaultPrintstyle }[0]{xmPrintstyle.sty}
-\newcommand {\luastring }[1]{"\luatexluaescapestring {#1}"}
-\newcommand {\luastringO }[1]{\luastring {\unexpanded \expandafter {#1}}}
-\newcommand {\luastringN }[1]{\luastring {\unexpanded {#1}}}
-\newcommand {\RestoreMathJaxEnvironment }[1]{\expandafter \let \csname #1\expandafter \endcsname \csname mathjax-#1\endcsname \expandafter \let \csname end#1\expandafter \endcsname \csname mathjax-end#1\endcsname }
 \newcommand {\maketitle }[0]{}
 \newcommand {\problem }[0]{ }
 \newcommand {\exercise }[0]{ }
@@ -73,23 +71,23 @@
 </p><!--  l. 16  --><p class='noindent'><a class='ximera-label' id='xim_FracsGCFSimplify'></a>
 </p>
 <h3 class='likesectionHead' id='greatest-common-factor-gcf'><a id='x1-1000'></a>Greatest Common Factor (GCF)</h3>
-<!--  l. 21  --><p class='noindent'>In the next section, we will simplify fractions using the largest number that evenly
-divides into both the numerator and denominator.
+<!--  l. 21  --><p class='noindent'>In the next section, we will simplify fractions using the largest number that evenly divides
+into both the numerator and denominator.
 </p>
-<div class='theorem-like problem-environment definition' id='problem1' titletext=' definition'><a id='x1-1001r1'></a>The <strong>greatest common factor</strong> is the largest whole number that divides evenly into
-two or more numbers. Equivalently, it is the largest whole number that is a factor of
-two or more numbers.
+<div class='theorem-like problem-environment definition' id='problem1' titletext=' definition'><a id='x1-1001r1'></a>The <strong>greatest common factor</strong> is the largest whole number that divides evenly into two or
+more numbers. Equivalently, it is the largest whole number that is a factor of two or more
+numbers.
 </div>
-<div class='problem-environment problem' id='problem2' numbered=' ' role='article' titletext=' Problem'>  <span style='color:#B34700;'><strong>True or False</strong></span> The GCF will always be less than or equal to the smallest number
-in the group.
+<div class='problem-environment problem' id='problem2' numbered=' ' role='article' titletext=' Problem'> <span style='color:#B34700;'><strong>True or False</strong></span> The GCF will always be less than or equal to the smallest number in the
+group.
 <div class='multiple-choice' id='problem3' titletext=' Multiple Choice'><span class='choice correct ' id='choice1'>True </span><span class='choice  ' id='choice2'>False</span> </div>
-<div class='feedback' data-feedback='correct' id='feedback4' titletext=' Feedback (correct)'> That’s right! Since the GCF evenly divides into each number, it can’t be larger than
-the smallest number. </div>
+<div class='feedback' data-feedback='correct' id='feedback4' titletext=' Feedback (correct)'> That’s right! Since the GCF evenly divides into each number, it can’t be larger than the
+smallest number. </div>
 </div>
 <div class='theorem-like problem-environment procedure' id='problem5' titletext=' procedure'><a id='x1-1002r2'></a><span class='theorem-like-title'><strong>Finding the GCF Using Lists of Factors</strong></span>
-<!--  l. 47  --><p class='noindent'>List the factors of each number and look for the largest number that appears in each
-list. <strong>Alternatively</strong>, only list the factors of the smallest number then look for the
-largest factor that evenly divides into the other number(s).
+<!--  l. 47  --><p class='noindent'>List the factors of each number and look for the largest number that appears in each list.
+<strong>Alternatively</strong>, only list the factors of the smallest number then look for the largest factor
+that evenly divides into the other number(s).
 </p>
 </div>
 <div class='theorem-like problem-environment example' id='problem6' titletext=' example'><a id='x1-1003r3'></a>
@@ -103,12 +101,12 @@ largest factor that evenly divides into the other number(s).
 </p>
 <div class='flushleft'>
 <!--  l. 61  --><p class='noindent'> 
-                              <span class='mathjax-inline'>\(\begin{aligned} &amp; \textbf {Factors of 12}: \ 1, 2, 3, 4, 6, 12 \\[1.5ex] &amp; \textbf {Factors of 36}: \ 1, 2, 3, 4, 6, 9, 12, 18, 36 \end{aligned}\)</span></p></div>
-<!--  l. 69  --><p class='noindent'>The <em>common factors</em> of 12 and 36 are 1, 2, 3, 4, 6, and 12. So, the <strong>greatest
-common factor</strong> is 12.
+                                   <span class='mathjax-inline'>\(\begin{aligned} &amp; \textbf {Factors of 12}: \ 1, 2, 3, 4, 6, 12 \\[1.5ex] &amp; \textbf {Factors of 36}: \ 1, 2, 3, 4, 6, 9, 12, 18, 36 \end{aligned}\)</span></p></div>
+<!--  l. 69  --><p class='noindent'>The <em>common factors</em> of 12 and 36 are 1, 2, 3, 4, 6, and 12. So, the <strong>greatest common
+factor</strong> is 12.
 </p>
-<div class='theorem-like problem-environment remark' id='problem8' titletext=' remark'><a id='x1-1005r5'></a>Notice that it is more efficient to list the factors of 12 and look for the largest number
-that evenly divides into 36. </div>
+<div class='theorem-like problem-environment remark' id='problem8' titletext=' remark'><a id='x1-1005r5'></a>Notice that it is more efficient to list the factors of 12 and look for the largest number that
+evenly divides into 36. </div>
 </div>
 </div>
 <div class='problem-environment problem' id='problem9' numbered=' ' role='article' titletext=' Problem'>  Find the GCF of <span class='mathjax-inline'>\(20\)</span> and <span class='mathjax-inline'>\(30.\)</span>
@@ -117,9 +115,10 @@ that evenly divides into 36. </div>
 <li class='enumerate' id='x1-1007x1'>     
 <!--  l. 85  --><p class='noindent'>List the factors of <span class='mathjax-inline'>\(20\)</span> and <span class='mathjax-inline'>\(30.\)</span>
 </p>     
-<div class='multiple-choice' id='problem10' titletext=' Multiple Choice'><span class='choice  ' id='choice3'><strong>Factors of 20</strong>: 1, 2, 4, 5, 20  <strong>Factors of 30</strong>: 1, 2, 3, 5, 6, 10, 15, 30</span> <span class='choice  ' id='choice4'><strong>Factors of 20</strong>: 1, 2, 4, 5, 10, 20  <strong>Factors of 30</strong>: 1, 2, 3, 5, 10, 15, 30</span> <span class='choice correct ' id='choice5'><strong>Factors of 20</strong>: 1, 2, 4, 5, 10, 20  <strong>Factors of 30</strong>: 1, 2, 3, 5, 6, 10, 15,
-30</span> <span class='choice  ' id='choice6'><strong>Factors of 20</strong>: 2, 4, 5, 10  <strong>Factors of 30</strong>: 2, 3, 5, 6, 10, 15</span>
-</div>     
+<div class='multiple-choice' id='problem10' titletext=' Multiple Choice'><span class='choice  ' id='choice3'><strong>Factors of 20</strong>: 1, 2, 4, 5, 20  <strong>Factors of 30</strong>: 1, 2, 3, 5, 6, 10, 15, 30</span> <span class='choice  ' id='choice4'><strong>Factors of
+20</strong>: 1, 2, 4, 5, 10, 20  <strong>Factors of 30</strong>: 1, 2, 3, 5, 10, 15, 30</span> <span class='choice correct ' id='choice5'><strong>Factors of 20</strong>: 1, 2, 4,
+5, 10, 20  <strong>Factors of 30</strong>: 1, 2, 3, 5, 6, 10, 15, 30</span> <span class='choice  ' id='choice6'><strong>Factors of 20</strong>: 2, 4, 5, 10
+ <strong>Factors of 30</strong>: 2, 3, 5, 6, 10, 15</span> </div>
 </li>
 <li class='enumerate' id='x1-1009x2'>     
 <!--  l. 94  --><p class='noindent'>Based on the lists above, what is the greatest common factor (GCF) of <span class='mathjax-inline'>\(20\)</span> and
@@ -128,15 +127,15 @@ that evenly divides into 36. </div>
 <div class='mathjax-block'>\[ \text {GCF} = \answer {10} \]</div>
 </li></ol>
 </div>
+<div class='problem-environment problem' id='problem11' numbered=' ' role='article' titletext=' Problem'> Find the GCF of 15 and 20 by listing the factors of both numbers or just the number 15.
+Use whichever technique you prefer.
                                                                   
 
                                                                   
-<div class='problem-environment problem' id='problem11' numbered=' ' role='article' titletext=' Problem'>  Find the GCF of 15 and 20 by listing the factors of both numbers or just the
-number 15. Use whichever technique you prefer.
 <div class='mathjax-block'>\[ \textrm {GCF} = \answer {5} \]</div>
 </div>
-<div class='problem-environment problem' id='problem12' numbered=' ' role='article' titletext=' Problem'>  Find the GCF of 24 and 60 by listing the factors of both numbers or just the
-number 24. Use whichever technique you prefer.
+<div class='problem-environment problem' id='problem12' numbered=' ' role='article' titletext=' Problem'> Find the GCF of 24 and 60 by listing the factors of both numbers or just the number 24.
+Use whichever technique you prefer.
 <div class='mathjax-block'>\[ \textrm {GCF} = \answer {12} \]</div>
 </div>
 <div class='theorem-like problem-environment procedure' id='problem13' titletext=' procedure'><a id='x1-1010r6'></a><span class='theorem-like-title'><strong>Finding the GCF Using Prime Factorizations</strong></span>
@@ -151,8 +150,8 @@ factors.
 <!--  l. 131  --><p class='noindent'>We begin by finding the prime factorization of each number.
 </p>
 <div class='eqnarray'><div class='mathjax-env mathjax-eqnarray*'>\begin{eqnarray*} 12 &amp;=&amp; 2 \cdot 2 \cdot 2 \cdot 3 \\ &amp; &amp; \\ 36 &amp;=&amp; 2 \cdot 2 \cdot 3 \cdot 3 \\ \end{eqnarray*}</div></div>
-<!--  l. 139  --><p class='noindent'>The common factors are 2 and 3. There are two factors of 2 and one factor of 3 in
-<em>both</em> factorizations, therefore
+<!--  l. 139  --><p class='noindent'>The common factors are 2 and 3. There are two factors of 2 and one factor of 3 in <em>both</em>
+factorizations, therefore
 </p>
 <div class='eqnarray'><div class='mathjax-env mathjax-eqnarray*'>\begin{eqnarray*} \textrm {GCF} \ &amp;=&amp; 2 \cdot 2 \cdot 3 \\ &amp; &amp; \\ &amp;=&amp; \answer {12} \\ \end{eqnarray*}</div></div>
 </div> </div>
@@ -160,31 +159,30 @@ factors.
 <div class='eqnarray'><div class='mathjax-env mathjax-eqnarray*'>\begin{eqnarray*} 60 &amp;=&amp; 2 \cdot 2 \cdot 3 \cdot 5 \\ &amp; &amp; \\ 75 &amp;=&amp; 3 \cdot 5 \cdot 3 \\ \end{eqnarray*}</div></div>
 <!--  l. 160  --><p class='noindent'>GCF = <span class='mathjax-inline'>\(\answer {15}\)</span>
 </p>
-<div class='feedback' data-feedback='attempt' id='feedback17' titletext=' Feedback (attempt)'>Excellent! The common factors are 3 and 5. There is one factor of 3 and one factor of
-5 in <strong>both</strong> factorizations, so the GCF = <span class='mathjax-inline'>\(3 \cdot 5\)</span> which equals 15. </div>
+<div class='feedback' data-feedback='attempt' id='feedback17' titletext=' Feedback (attempt)'>Excellent! The common factors are 3 and 5. There is one factor of 3 and one factor of 5 in
+<strong>both</strong> factorizations, so the GCF = <span class='mathjax-inline'>\(3 \cdot 5\)</span> which equals 15. </div>
 </div>
 <div class='problem-environment problem' id='problem18' numbered=' ' role='article' titletext=' Problem'>  Find the GCF of 85 and 150 using their prime factorizations shown below.
 <div class='eqnarray'><div class='mathjax-env mathjax-eqnarray*'>\begin{eqnarray*} 85 &amp;=&amp; 5 \cdot 17 \\ &amp; &amp; \\ 150 &amp;=&amp; 2 \cdot 3 \cdot 5 \cdot 5 \\ \end{eqnarray*}</div></div>
+<!--  l. 180  --><p class='noindent'>GCF = <span class='mathjax-inline'>\(\answer {5}\)</span>
+</p>
                                                                   
 
                                                                   
-<!--  l. 180  --><p class='noindent'>GCF = <span class='mathjax-inline'>\(\answer {5}\)</span>
-</p>
 </div>
 <!--  l. 185  --><p class='noindent'>The GCF can be used to solve problems involving groups of things that need to be
-divided efficiently, with no waste. Use what you’ve learned about finding the GCF to
-solve the following application problems.
+divided efficiently, with no waste. Use what you’ve learned about finding the GCF to solve
+the following application problems.
 </p>
-<div class='problem-environment problem' id='problem19' numbered=' ' role='article' titletext=' Problem'>  You are creating identical goodie bags for a child’s birthday party. You
-have <strong>18</strong> Airheads, <strong>24</strong> Tootsie Rolls and <strong>36</strong> Kit-Kats. What is the <strong>greatest</strong>
-number of identical goodie bags you can make if you want to use all of the
-candy?
+<div class='problem-environment problem' id='problem19' numbered=' ' role='article' titletext=' Problem'>  You are creating identical goodie bags for a child’s birthday party. You have <strong>18</strong>
+Airheads, <strong>24</strong> Tootsie Rolls and <strong>36</strong> Kit-Kats. What is the <strong>greatest</strong> number of identical
+goodie bags you can make if you want to use all of the candy?
 <div class='mathjax-block'>\[ \textrm {Greatest Number of Goodie Bags} = \answer {6} \]</div>
-<div class='problem-environment hint' id='problem20' numbered=' ' role='article' titletext=' hint'>  To solve this, you need to find the Greatest Common Factor (GCF) of 18, 24, and
-36. List the factors for each number and find the largest one that appears in all three
-lists.    </div>
-<!--  l. 199  --><p class='noindent'>Now that you know you can make identical goodie bags with no waste, how many of
-each candy will be in <strong>each</strong> bag?
+<div class='problem-environment hint' id='problem20' numbered=' ' role='article' titletext=' hint'> To solve this, you need to find the Greatest Common Factor (GCF) of 18, 24, and 36.
+List the factors for each number and find the largest one that appears in all three lists.
+</div>
+<!--  l. 199  --><p class='noindent'>Now that you know you can make identical goodie bags with no waste, how many of each
+candy will be in <strong>each</strong> bag?
 </p>     
 <ul class='itemize1'>
 <li class='itemize'>Airheads: <span class='mathjax-inline'>\(\answer {3}\)</span>
@@ -199,17 +197,17 @@ each candy will be in <strong>each</strong> bag?
 carpenter wants to cut all three boards into smaller pieces of equal length, so that
 there is no scrap wood left over. What is the longest possible length for these
 pieces?
+<div class='mathjax-block'>\[ \textrm {Longest Length } = \answer {4} \ \textrm {feet} \]</div>
+<div class='problem-environment hint' id='problem23' numbered=' ' role='article' titletext=' hint'> Find the GCF of 8, 12, and 20. This is largest number that divides evenly into all three
+lengths and is therefore the longest length.    </div>
                                                                   
 
                                                                   
-<div class='mathjax-block'>\[ \textrm {Longest Length } = \answer {4} \ \textrm {feet} \]</div>
-<div class='problem-environment hint' id='problem23' numbered=' ' role='article' titletext=' hint'>  Find the GCF of 8, 12, and 20. This is largest number that divides evenly into all
-three lengths and is therefore the longest length.    </div>
 <!--  l. 226  --><p class='noindent'>How many pieces will the carpenter have after cutting all three boards?
 </p>
 <div class='mathjax-block'>\[ \textrm {Total Pieces } = \ \answer {10} \]</div>
-<div class='problem-environment hint' id='problem24' numbered=' ' role='article' titletext=' hint'>  Divide each board’s length by the GCF to see how many pieces come from each
-board, then add them.    </div>    </div>
+<div class='problem-environment hint' id='problem24' numbered=' ' role='article' titletext=' hint'> Divide each board’s length by the GCF to see how many pieces come from each board,
+then add them.    </div>    </div>
 </body> 
  
 </html>
