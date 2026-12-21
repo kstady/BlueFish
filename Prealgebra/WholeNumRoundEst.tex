@@ -13,24 +13,30 @@
 
 \section*{Rounding Whole Numbers}
 
-Rounding simplifies a number to a nearby value that is easier to work with while keeping it close to the original amount.
+Rounding simplifies a number to a nearby value that is easier to work with.  A rounded number is an approximation of the original number, so it
+should be close to the original number.
+
 
 %We round to make numbers easier to work with when we don't need an exact value.  
 
 \begin{procedure}[\textbf{Rounding Whole Numbers}]
 
 \begin{enumerate}
-    \item Identify the digit in the place you're rounding to. This is the \textbf{rounding digit}.
-    \item Decide what to do with the rounding digit.
+    \item Identify the \textbf{rounding digit} (the digit in the place you're rounding to). 
+    \item Look at the digit to the right of the rounding digit to determine how to round.
+
      \begin{itemize}
      \item If the digit to its right is less than 5, keep the rounding digit the same.
      \item If the digit to its right is 5 or greater, add 1 to the rounding digit.
      \end{itemize}
+
+
     \item Replace every digit to the right of the rounding digit with 0.   
 \end{enumerate}
 
 \begin{remark}
-    The digits to the left of the rounding digit stay the same.
+    The digits to the left of the rounding digit stay the same and must be included in the final rounded number. 
+    Otherwise, the rounded number would be much smaller than the original number.
 \end{remark}
 
 \end{procedure}
@@ -41,9 +47,8 @@ Round $43,981$ to the nearest thousand.
 
 \begin{explanation}
 
-The rounding digit is $3$. The digit immediately to its right is $9$.
-Since $9$ is greater than $5$, we round up by increasing the rounding digit from $3$ to $4$ and replacing all digits to the right with 
-zeros.  \textbf{Do not include commas in your answer.}
+The rounding digit is $3$. The digit immediately to its right is $9$, so we round up by increasing the 
+rounding digit from $3$ to $4$ and replacing all digits to the right with zeros.  \textbf{Do not include commas in your answer.}
 \[
 43,981 \approx \answer{44000}
 \]
@@ -74,13 +79,22 @@ Round $76,379$ to the nearest ten thousand.  \textbf{Do not include commas in yo
 \]
 \end{problem}
 
+
+\begin{problem}
+Round $4,829,510,340$ to the nearest hundred million. \textbf{Do not include commas in your answer.}
+\[
+4,829,510,340 \approx \answer[format=integer]{4800000000}
+\]
+\end{problem}
+
+
 \section*{Estimating with Whole Numbers}
 
 Estimation allows us to quickly check whether an exact calculation is reasonable or find an approximate answer when an exact value is not needed.
 
 \begin{definition}[\textbf{Front-End Rounding for Estimation}]
 
-A common strategy to estimate sums, differences, and products is to round each number to its \textbf{highest (leftmost) place value} before performing the operation.
+A common strategy to estimate sums, differences and products is to round each number to its \textbf{highest (leftmost) place value} before performing the operation.
 \end{definition}
 
 \begin{remark}
@@ -91,22 +105,52 @@ We can also round each number to a specific place value, such as the nearest ten
 
 Use front-end rounding to estimate the sum.  \textbf{Do not include commas in your answers.}
 
-\[ 8412 + 1095 \] 
+\[ 8412 + 295 \] 
 
 
 \begin{itemize}
     \item $8412$ rounds to $\answer[format=integer]{8000}$
-    \item $1095$ rounds to $\answer[format=integer]{1000}$
-    \item \textbf{\textcolor{accessibleOrange}{Estimated Sum:}} $\answer[format=integer]{9000}$
+    \item $295$ rounds to $\answer[format=integer]{300}$
+    \item \textbf{\textcolor{accessibleOrange}{Estimated Sum:}} $\answer[format=integer]{8300}$
+\end{itemize}
+
+\begin{hint}
+Front-end rounding means we round each number to its highest place value.  The highest place value in $8412$ is the thousands place (rounding digit is 8), and the 
+highest place value in $295$ is the hundreds place (rounding digit is 2).
+\end{hint}
+
+\begin{feedback}[correct]
+The exact sum is $8412 + 295 = 8,707$, which should be relatively close to your estimate. 
+\end{feedback}
+
+\end{problem}
+
+
+
+\begin{problem}
+
+Rework the previous problem by rounding each number to the nearest hundred to estimate the sum.  \textbf{Do not include commas in your answers.}
+
+\[ 8412 + 295 \] 
+
+
+\begin{itemize}
+    \item $8412$ rounded to the nearest hundred is $\answer[format=integer]{8400}$
+    \item $295$ rounded to the nearest hundred is $\answer[format=integer]{300}$
+    \item \textbf{\textcolor{accessibleOrange}{Estimated Sum:}} $\answer[format=integer]{8700}$
 \end{itemize}
 
 
+
 \begin{feedback}[correct]
-The exact sum is $8412 + 1095 = 9,507$, which should be close to your estimate. 
+You can see that rounding each number to the nearest hundred gives a more accurate estimate of the exact sum (8707) than front-end rounding.  
+Estimation with front-end rounding is less accurate than rounding each number to the same place value, but it is often preferred since 
+it makes the calculations easier.
 \end{feedback}
 
 
 \end{problem}
+
 
 
 \begin{problem}
