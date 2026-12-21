@@ -5,312 +5,351 @@
 \title{Multiplication Practice}
 
 \begin{document}
+
+
 \begin{abstract}
 
 \end{abstract}
 \maketitle
 
-\begin{multicols}{2}
-\begin{problem}
+
+\section*{Why Practice Multiplication?}
+
+Knowing basic multiplication facts is a fundamental skill that will help you throughout this class and beyond.  Remember that multiplication 
+is just a shortcut for repeated addition of the same number.  For example, $3 \cdot 4$ is shorthand for adding the number $3$ four times, which 
+is equivalent to adding the number $4$ three times.  
+
+\begin{align*}
+3 \times 4 &= 3 + 3 + 3 + 3   &   4 \times 3 &= 4 + 4 + 4 \\
+           &= 12              &              &= 12
+\end{align*}
+
+Below is a multiplication table for the numbers $1$ through $10$.  The numbers along the diagonal are called \textbf{perfect squares}, 
+which result from multiplying a number by itself.  For example, the numbers $9$ and $49$ are perfect squares because $3 \cdot 3 = 9$ and 
+$7 \cdot 7 = 49$.  Note that you only need to memorize half of the table: the diagonal and above (or below), since the order in which we multiply 
+numbers does not matter.  This property of multiplication is called the \textbf{commutative property}.
+
+
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+
+  % Off-white background canvas
+  \fill[bgOffWhite] (-0.75, 1.65) rectangle (11.75, -11.75);
+
+  % Title
+  \node[font=\bfseries\fontsize{20}{24}\selectfont, text=darkText] 
+    at (5.5, 0.85) {Multiplication Table (1--10)};
+
+  % Top-left multiplication symbol cell
+  \fill[white] (0, 0) rectangle (1, -1);
+  \node[font=\bfseries\Large, text=darkText] at (0.5, -0.5) {$\times$};
+
+  % Top header row & Left header column (1 to 10)
+  \foreach \i in {1,...,10} {
+    % Top header
+    \fill[navyHeader] (\i, 0) rectangle (\i+1, -1);
+    \node[font=\bfseries\large, text=white] at (\i+0.5, -0.5) {\i};
+    
+    % Left header
+    \fill[navyHeader] (0, -\i) rectangle (1, -\i-1);
+    \node[font=\bfseries\large, text=white] at (0.5, -\i-0.5) {\i};
+  }
+
+  % Inner 10x10 product grid
+  \foreach \r in {1,...,10} {
+    \foreach \c in {1,...,10} {
+      \pgfmathtruncatemacro{\prod}{\r * \c}
+      \ifnum\r=\c
+        % Diagonal square numbers
+        \fill[skyDiag] (\c, -\r) rectangle (\c+1, -\r-1);
+        \node[font=\bfseries\large, text=darkText] at (\c+0.5, -\r-0.5) {\prod};
+      \else
+        % Alternating white (odd rows) and pale ice-blue (even rows)
+        \ifodd\r
+          \fill[white] (\c, -\r) rectangle (\c+1, -\r-1);
+        \else
+          \fill[iceBlue] (\c, -\r) rectangle (\c+1, -\r-1);
+        \fi
+        \node[font=\large, text=darkText] at (\c+0.5, -\r-0.5) {\prod};
+      \fi
+    }
+  }
+
+  % Crisp cell grid lines and outer border
+  \draw[gridBorder, line width=0.6pt] (0, 0) grid (11, -11);
+  \draw[gridBorder, line width=1.1pt] (0, 0) rectangle (11, -11);
+
+\end{tikzpicture}
+\xmalt{A 10-by-10 multiplication table titled ``Multiplication Table (1–10)." The top header row and leftmost column display the numbers 1 
+through 10, meeting at a multiplication symbol in the top-left corner. Inside the grid, all products from 1 times 1 to 10 times 10 
+are arranged in alternating shaded rows for readability, with the main diagonal square numbers (1, 4, 9, 16, 25, 36, 49, 64, 81, 100) 
+highlighted.}
+\end{center}
+
+
+
+\section*{Practice Problems}
+
+Use the practice problems below to build your speed and confidence before moving into the rest of the course!   \textbf{To check your answers}, 
+click the blue box with a question mark, or use the Enter key on your keyboard. If your answer is wrong, you will see a red box with an x. If 
+your answer is correct, it will turn blue. 
+
+\begin{problem}  Multiply.
 \[
-9 \times 7 = \answer{63}
+8 \times 7 = \answer{56}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-8 \times 2 = \answer{16}
+4 \times 9 = \answer{36}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-6 \times 10 = \answer{60}
+2 \times 8 = \answer{16}
 \]
 \end{problem}
 
-\begin{problem}
-\[
-1 \times 7 = \answer{7}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-1 \times 1 = \answer{1}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-5 \times 9 = \answer{45}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-12 \times 5 = \answer{60}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-4 \times 3 = \answer{12}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-12 \times 11 = \answer{132}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-3 \times 9 = \answer{27}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-5 \times 4 = \answer{20}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-4 \times 10 = \answer{40}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-8 \times 12 = \answer{96}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-11 \times 8 = \answer{88}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-4 \times 2 = \answer{8}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-11 \times 10 = \answer{110}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-11 \times 3 = \answer{33}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-11 \times 11 = \answer{121}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-3 \times 7 = \answer{21}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-6 \times 2 = \answer{12}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-5 \times 7 = \answer{35}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-4 \times 11 = \answer{44}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-6 \times 11 = \answer{66}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-3 \times 5 = \answer{15}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-2 \times 2 = \answer{4}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-10 \times 2 = \answer{20}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-5 \times 11 = \answer{55}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-6 \times 3 = \answer{18}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-9 \times 9 = \answer{81}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-7 \times 6 = \answer{42}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-9 \times 6 = \answer{54}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-8 \times 8 = \answer{64}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-6 \times 8 = \answer{48}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-7 \times 2 = \answer{14}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-10 \times 10 = \answer{100}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-2 \times 5 = \answer{10}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-12 \times 9 = \answer{108}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-4 \times 4 = \answer{16}
-\]
-\end{problem}
-
-\begin{problem}
+\begin{problem}  Multiply.
 \[
 6 \times 6 = \answer{36}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-11 \times 9 = \answer{99}
+3 \times 5 = \answer{15}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-4 \times 7 = \answer{28}
+10 \times 7 = \answer{70}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-3 \times 2 = \answer{6}
+1 \times 6 = \answer{6}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-8 \times 9 = \answer{72}
+9 \times 8 = \answer{72}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
 5 \times 10 = \answer{50}
 \]
 \end{problem}
 
-\begin{problem}
-\[
-12 \times 7 = \answer{84}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-12 \times 12 = \answer{144}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-2 \times 12 = \answer{24}
-\]
-\end{problem}
-
-\begin{problem}
-\[
-9 \times 4 = \answer{36}
-\]
-\end{problem}
-
-\begin{problem}
+\begin{problem}  Multiply.
 \[
 3 \times 3 = \answer{9}
 \]
 \end{problem}
 
-\begin{problem}
+\begin{problem}  Multiply.
 \[
-1 \times 12 = \answer{12}
+7 \times 4 = \answer{28}
 \]
 \end{problem}
 
-\end{multicols}
+\begin{problem}  Multiply.
+\[
+2 \times 10 = \answer{20}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+6 \times 9 = \answer{54}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+8 \times 8 = \answer{64}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+4 \times 5 = \answer{20}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+10 \times 1 = \answer{10}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+7 \times 7 = \answer{49}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+3 \times 8 = \answer{24}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+9 \times 5 = \answer{45}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+6 \times 10 = \answer{60}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+2 \times 7 = \answer{14}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+4 \times 4 = \answer{16}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+8 \times 5 = \answer{40}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+10 \times 9 = \answer{90}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+3 \times 6 = \answer{18}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+7 \times 9 = \answer{63}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+1 \times 8 = \answer{8}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+5 \times 6 = \answer{30}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+4 \times 10 = \answer{40}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+9 \times 9 = \answer{81}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+3 \times 7 = \answer{21}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+6 \times 8 = \answer{48}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+2 \times 9 = \answer{18}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+5 \times 5 = \answer{25}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+10 \times 8 = \answer{80}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+4 \times 6 = \answer{24}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+9 \times 3 = \answer{27}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+7 \times 5 = \answer{35}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+10 \times 10 = \answer{100}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+8 \times 4 = \answer{32}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+6 \times 7 = \answer{42}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+3 \times 4 = \answer{12}
+\]
+\end{problem}
+
+\begin{problem}  Multiply.
+\[
+10 \times 3 = \answer{30}
+\]
+\end{problem}
 
 \end{document}
