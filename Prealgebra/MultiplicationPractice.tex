@@ -40,9 +40,14 @@ numbers does not change the result.  This property of multiplication is called t
   \node[font=\bfseries\fontsize{20}{24}\selectfont, text=darkText] 
     at (5.5, 0.85) {Multiplication Table (1--10)};
 
-  % Top-left multiplication symbol cell
-  \fill[white] (0, 0) rectangle (1, -1);
-  \node[font=\bfseries\Large, text=darkText] at (0.5, -0.5) {$\mathbf{\times}$};
+  % Old Top-left multiplication symbol cell
+  %\fill[white] (0, 0) rectangle (1, -1);
+  %\node[font=\bfseries\Large, text=darkText] at (0.5, -0.5) {$\mathbf{\times}$};
+
+% Top-left multiplication symbol cell
+\fill[blue!10] (0, 0) rectangle (1, -1); % Subtle tint instead of plain white
+\node[font=\Huge, text=darkText] at (0.5, -0.5) {$\boldsymbol{\times}$};
+
 
   % Top header row & Left header column (1 to 10)
   \foreach \i in {1,...,10} {
