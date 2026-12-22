@@ -29,7 +29,7 @@ which result from multiplying a number by itself.  For example, the numbers $9$ 
 $7 \cdot 7 = 49$.  Note that you only need to memorize half of the table: the diagonal and above (or below), since the order in which we multiply 
 numbers does not change the result.  This property of multiplication is called the \textbf{commutative property}.
 
-
+\definecolor{diagblue}{HTML}{9CC1E6}
 \begin{center}
 \begin{tikzpicture}[x=1cm, y=1cm]
 
@@ -40,9 +40,6 @@ numbers does not change the result.  This property of multiplication is called t
   \node[font=\bfseries\fontsize{20}{24}\selectfont, text=darkText] 
     at (5.5, 0.85) {Multiplication Table (1--10)};
 
-  % Old Top-left multiplication symbol cell
-  %\fill[white] (0, 0) rectangle (1, -1);
-  %\node[font=\bfseries\Large, text=darkText] at (0.5, -0.5) {$\mathbf{\times}$};
 
 % Top-left multiplication symbol cell
 \fill[blue!10] (0, 0) rectangle (1, -1); % Subtle tint instead of plain white
@@ -66,7 +63,7 @@ numbers does not change the result.  This property of multiplication is called t
       \pgfmathtruncatemacro{\prod}{\r * \c}
       \ifnum\r=\c
         % Diagonal square numbers
-        \fill[skyDiag] (\c, -\r) rectangle (\c+1, -\r-1);
+        \fill[diagblue] (\c, -\r) rectangle (\c+1, -\r-1);
         \node[font=\bfseries\large, text=darkText] at (\c+0.5, -\r-0.5) {\prod};
       \else
         % Alternating white (odd rows) and pale ice-blue (even rows)
