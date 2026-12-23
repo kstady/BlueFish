@@ -149,32 +149,10 @@ A 2 ft wide concrete walkway surrounding a pool is going to be installed as show
 
 \vspace{0.2in}
 
-\begin{center}
-    \includegraphics[width=0.75\textwidth, 
-    alt={Illustration of a pool with dimensions....}]{plainpool.jpg}
-\end{center}
-
-\begin{center}
-\begin{tikzpicture}[scale=1, >=latex]
-    % Outer green deck/yard (22 ft x 14 ft)
-    \node[rectangle, thick, draw=black, fill=green!80, minimum width=4cm, minimum height=3cm] (yard) at (0,0) {};
-    \node[below=4pt] at (yard.south) {22 ft};
-    \node[right=4pt] at (yard.east)  {14 ft};
-
-    % Inner blue pool
-    \node[rectangle, thick, draw=black, fill=darkpastelblue!70, minimum width=3cm, minimum height=2cm] (r) at (0,0) {};
-
-    % Two smooth waves: one in the middle, one above and to the left
-    \draw[white!85!darkpastelblue, thick, line cap=round]
-        (-0.35, -0.02) to[bend left=18] ( 0.05, -0.02) to[bend right=18] ( 0.45, -0.02)
-        (-1.15,  0.42) to[bend left=18] (-0.75,  0.42) to[bend right=18] (-0.35,  0.42);
-
-    % Pool dimension labels placed inside the pool
-    \node[above=2pt, font=\footnotesize] at (r.south) {18 ft};
-    \node[left=2pt, font=\footnotesize]  at (r.east)  {10 ft};
-\end{tikzpicture}
-%\xmalt{A green rectangle measuring 22 ft by 14 ft surrounding a smaller blue rectangular pool with two smooth wave lines in the water, labeled 18 ft along its bottom inside edge and 10 ft along its right inside edge.}
-\end{center}
+%\begin{center}
+   % \includegraphics[width=0.75\textwidth, 
+   % alt={Illustration of a pool with dimensions....}]{plainpool.jpg}
+%\end{center}
 
 
 Find the area of the larger rectangle (walkway and pool).
@@ -263,7 +241,114 @@ Since the figure is made of two rectangles, add the area of each rectangle to fi
 
 \end{problem}
 
+\begin{definition}[\textbf{Parallelogram}]
 
+A \(\textbf{parallelogram}\) is a four-sided polygon with opposite sides that are parallel and equal in length. Its base, $b$, is the side that meets the height at a right angle.
+
+
+\begin{center}
+\begin{tikzpicture}
+  % Parallelogram node filled with midnightblue!40
+  \node (a) [trapezium, trapezium left angle=60, trapezium right angle=120,
+             minimum width=3cm, minimum height=2cm, draw=black, thick,
+             fill=green!60,
+             label={[below/.expanded=\pgfkeysvalueof{/pgf/inner ysep},
+                     inner ysep=+0pt]bottom side:$b$},
+             label=left:$a$,
+             coordinate suffix = blc at bottom left corner,
+             coordinate suffix = nw  at north west,
+             outer sep=+0pt,
+             ] {};
+
+  % Dashed height line and right-angle marker
+  \draw [thick, densely dashed] (a nw) -- node [right] {$h$} (a nw |- a.south) coordinate (a1);
+  \draw [thick] (a1) ++(0, 0.2) -- ++(0.2, 0) -- ++(0, -0.2);
+
+  % Area and Perimeter formulas
+  \node[anchor=west] at (3.2, 0.7) {\textbf{Area of a Parallelogram}};
+  \node[anchor=west] at (3.2, 0.1) {$A = bh$};
+  \node[anchor=west] at (3.2, -0.6) {\textbf{Perimeter of a Parallelogram}};
+  \node[anchor=west] at (3.2, -1.2) {$P = 2a + 2b$};
+\end{tikzpicture}
+%\xmalt{A parallelogram shaded light midnight blue with base b, slanted side a, and a vertical dashed height line h forming a right angle with the base. To the right are the formulas: Area of a Parallelogram, A equals b times h, and Perimeter of a Parallelogram, P equals 2a plus 2b.}
+\end{center}
+
+\end{definition}
+
+\begin{remark}  
+Rectangles and squares are special parallelograms with $90^\circ$ interior angles.  When the angles are not $90^\circ$, the vertical height $h$ is shorter than the slanted side $a$, so be sure to use $h$ when calculating the area.
+
+\end{remark}  
+
+
+\vspace{0.2in}
+\begin{problem}
+Find the area and perimeter of the parallelogram.  
+
+
+
+\vspace{0.2in}
+\begin{tikzpicture}
+\node (a) [trapezium, trapezium left angle=60, trapezium right angle=120,
+           minimum width=3cm, minimum height=2cm, draw, thick, fill=poolblue!30,
+           label={[below/.expanded=\pgfkeysvalueof{/pgf/inner ysep},
+                   inner ysep=+0pt] bottom side:\small $10$ in},
+           label=left:{\small $15$ in },
+           coordinate suffix = blc at bottom left corner,
+           coordinate suffix = nw  at north west,
+           outer sep=+0pt,
+           ] {};
+\draw [thick, densely dashed] (a nw) -- node [right] {\small $12$ in} (a nw |- a.south) coordinate (a1);
+
+\draw[thick] (-1.2,-1)--(-1.2,-0.8)--(-1, -0.8);
+\end{tikzpicture}
+
+
+\begin{center}
+  $\textbf{Area} = \answer{120}$ \wordChoice{\choice{in}\choice[correct]{in$^2$}}
+\end{center}
+ 
+
+\begin{center}
+  $\textbf{Perimeter} = \answer{50}$ \wordChoice{\choice[correct]{in}\choice{in$^2$}}
+\end{center}
+
+\end{problem} 
+
+\begin{problem}
+A scissor lift uses crisscross metal beams that form linked parallelograms to raise workers straight up into the air.
+
+Suppose one parallelogram section of a scissor lift is made of four metal bars, each measuring $5\text{ ft}$ long.
+
+\begin{enumerate}
+    \item When the lift is lowered, the parallelogram has a base of $5\text{ ft}$ and a perpendicular height of $2\text{ ft}$.
+    %\begin{center}
+        %\includegraphics[width=0.75\textwidth]{scissorliftdown.jpg}
+    %\end{center}
+    \begin{itemize}
+        \item What is the perimeter of this parallelogram section? $\answer{20}\text{ ft}$
+        \item What is the area of this parallelogram section? $\answer{10}\text{ ft}^2$
+    \end{itemize}
+
+\newpage
+    \item As hydraulic fluid pushes the beams upward, the base stays $5\text{ ft}$, the slanted side lengths stay $5\text{ ft}$, and the perpendicular height increases to $4\text{ ft}$.
+    %\begin{center}
+       % \includegraphics[width=0.75\textwidth]{scissorliftup.jpg}
+    %\end{center}
+    \begin{itemize}
+        \item What is the new perimeter of this parallelogram section? $\answer{20}\text{ ft}$
+        \item What is the new area of this parallelogram section? $\answer{20}\text{ ft}^2$
+    \end{itemize}
+\end{enumerate}
+
+\begin{hint}
+Because the metal bars are solid steel, their outer lengths ($5\text{ ft}$) never change—only the angle and perpendicular height ($h$) change as the lift rises.
+\end{hint}
+
+\begin{feedback}[correct]
+Excellent! Notice how the perimeter stays constant at $20\text{ ft}$ because the metal bars don't stretch, while the area doubles from $10\text{ ft}^2$ to $20\text{ ft}^2$ as the height doubles!
+\end{feedback}
+\end{problem}
 
 
 
