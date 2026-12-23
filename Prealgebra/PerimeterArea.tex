@@ -1,0 +1,145 @@
+\documentclass{ximera}
+
+
+
+
+
+
+\title{Perimeter and Area}   % Use xmlatex ghaction or xmlatex all -s to compile when SERVE refuses to work.
+\author{Kelly Stady}
+\license{CC: 0}         % replace with an appropriate license, or set it in xmPreamble
+
+\begin{document}
+
+\begin{abstract}
+
+\end{abstract}
+
+\maketitle
+\label{xim:PerimeterArea}
+
+
+\section*{Polygons and Perimeter}
+
+A \textbf{polygon} is a two-dimensional closed figure formed with straight-line segments, such as a rectangle or triangle.  \textbf{Perimeter} is the \textbf{total distance around a shape} and is found by adding the lengths of each side.  The units of perimeter will be the same as the unit of length for each side.  Some common units of perimeter are feet, meter, inch and mile.
+
+
+
+\begin{problem}
+Find the perimeter of the polygon. 
+
+
+
+\begin{center}
+\begin{tikzpicture}[scale=1, >=latex]
+    % Quadrilateral filled with mulberry and outlined with a thick black border
+    \draw[fill=royalpurple!50, draw=black, very thick, line join=round]
+        (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
+
+    % Whole-number side length labels positioned cleanly along each edge
+    \node[above left=2pt]  at (1.5, 1.5) {$5\text{ cm}$};
+    \node[below=4pt]       at (2.0, 0.0) {$4\text{ cm}$};
+    \node[below right=2pt] at (4.5, 0.5) {$2\text{ cm}$};
+    \node[above right=2pt] at (4.0, 2.0) {$4\text{ cm}$};
+    
+    
+\end{tikzpicture}
+%\xmalt{A shaded four-sided polygon with side lengths labeled 4 cm along the top-left edge, 4 cm along the top-right edge, 2 cm along the bottom-right edge, and 4 cm along the bottom edge.}
+\end{center}
+
+
+
+
+\textbf{Perimeter} = $\answer[format=integer]{15} \text{ cm}$
+
+\begin{hint}
+Add the lengths of each side of the polygon: $5 + 4 + 2 + 4$
+\end{hint}
+
+\end{problem}
+
+
+\newpage
+\section*{Area}
+
+\textbf{Area} is a measure of the \textbf{amount of surface enclosed in a two-dimensional region}.  The \textbf{units} of area
+are \textbf{squared}.  A square that is 1 inch on each side has an area of 1 square inch, written
+as 1 $\textrm{in}^2.$  A square that is 1 ft on each side has an area of 1 $\textrm{ft}^2$
+and so on.
+
+
+\vspace{0.1in}
+The \textbf{area} of the rectangle shown below can be found by adding the total number of square feet.  
+
+
+\begin{center}
+\begin{tikzpicture}[fill=wildblueyonder!50]
+    \matrix[
+        matrix of nodes,
+        nodes={draw=black, thick, fill, minimum size=1.6cm, inner sep=0pt},
+        nodes in empty cells,
+        column sep=-\pgflinewidth,
+        row sep=-\pgflinewidth
+    ] (M) {
+        & & & \\
+        & & & \\
+    };
+
+    % Thicker outer perimeter border
+    \draw[draw=black, ultra thick] (M-1-1.north west) rectangle (M-2-4.south east);
+
+    % Proportionally scaled labels on the bottom-left cell (M-2-1)
+    \node[left=5pt]  at (M-2-1.west)   {\normalsize 1 ft};
+    \node[below=5pt] at (M-2-1.south)  {\normalsize 1 ft};
+    \node            at (M-2-1.center) {\normalsize \textbf{1 ft\textsuperscript{2}}};
+\end{tikzpicture}
+%\xmalt{A grid of 8 shaded squares arranged in 2 rows and 4 columns. The bottom-left square is labeled 1 ft along its left edge, 1 ft along its bottom edge, and 1 square foot inside its center.}
+\end{center}
+
+\begin{align*}
+\textbf{Area} &= 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 \\
+            &= 8  \text{ ft}^\mathbf{2}
+\end{align*}
+
+
+Finding the area of the rectangle can be simplified by noting that the above process is equivalent to multiplying the length and width: $4 \times 2$.
+
+
+
+
+
+\begin{definition}{\textbf{Perimeter and Area of a Rectangle}}
+
+A \textbf{rectangle} is a four-sided polygon with four right ($90^\circ$) angles.  The longest side is called
+the \textbf{length} and the shortest side is called the \textbf{width}, denoted by $l$ and $w,$ respectively.
+
+\begin{center}
+\begin{tikzpicture}[scale=1, >=latex]
+    % Main shaded rectangle
+    \draw[very thick, fill=wildblueyonder!50] (1,1) -- (1,3) -- (5,3) -- (5,1) -- cycle;
+
+    % Right-angle corner markers drawn separately (no fill cancellation)
+    \draw[thick] (1, 1.15) -- (1.15, 1.15) -- (1.15, 1)
+                 (1, 2.85) -- (1.15, 2.85) -- (1.15, 3)
+                 (5, 2.85) -- (4.85, 2.85) -- (4.85, 3)
+                 (5, 1.15) -- (4.85, 1.15) -- (4.85, 1);
+
+    % Side labels and formulas
+    \node at (3, 0.7) {$l$};
+    \node at (5.3, 2) {$w$};
+    \node at (8, 3) {\textbf{Perimeter }};
+    \node at (8.1, 2.5) {$P = 2l + 2w$};
+    \node at (7.53, 1.5) {\textbf{Area }};
+    \node at (7.68, 1) {$A = lw$};
+\end{tikzpicture}
+%\xmalt{A shaded rectangle with four right-angle corner markers, bottom side labeled l, and right side labeled w. To the right of the rectangle are two formulas: Perimeter of a Rectangle, P equals 2l plus 2w, and Area of a Rectangle, A equals lw.}
+\end{center}
+\end{definition}
+
+
+\begin{remark} 
+A \textbf{square} is a special case of a rectangle, in which the length equals the width.
+\end{remark}
+
+
+\end{document}

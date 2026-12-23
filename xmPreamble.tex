@@ -30,12 +30,41 @@
 \definecolor{skyDiag}{HTML}{BEE0FA}
 \definecolor{gridBorder}{HTML}{1E3A5F}
 
+
+
+\definecolor{wildblueyonder}{rgb}{0.64, 0.68, 0.82}
+\definecolor{mulberry}{rgb}{0.77, 0.29, 0.55}
+\definecolor{darkraspberry}{rgb}{0.53, 0.15, 0.34}
+\definecolor{royalpurple}{rgb}{0.47, 0.32, 0.66}
+\definecolor{darkpastelblue}{rgb}{0.47, 0.62, 0.8}
+\definecolor{green}{rgb}{0.4,0.6,0.5}
+\definecolor{coral}{rgb}{1.0, 0.5, 0.31}
+\definecolor{midnightblue}{HTML}{191970}
+\definecolor{poolblue}{rgb}{0.45, 0.72, 0.85} % Use as fill=poolblue!65
+
+
+
+
 \usepackage{tcolorbox}  %Not needed for my ximera content.  Trying it out to create a better box around my rules in pdfs.
 \usepackage[dvipsnames]{xcolor}
 \usepackage{enumitem}  %To modify enumerate and itemize
 \usepackage{xcolor}
 \usepackage{booktabs}
 \usepackage[letterspace=40]{microtype}
+
+%Needed for Parallelogram
+\tikzset{
+  coordinate suffix/.style args={#1 at #2}{
+    % or: append after command =
+    %        coordinate (\tikzlastnode\space#1) at (\tikzlastnode.#2)
+    label={[name=\tikzlastnode\space#1,coordinate]#2:}}}
+
+\newcommand\undermat[2]{%
+  \makebox[0pt][l]{$\smash{\underbrace{\phantom{%
+    \begin{matrix}#2\end{matrix}}}_{\text{$#1$}}}$}#2}
+
+
+
 
 % Next 2 lines create spaces between items in itemize and enumerate - Maybe??
 \setitemize{itemsep=2.5ex}
@@ -67,8 +96,6 @@
 \definecolor{accessibleGlaucous}{HTML}{3B5E91}
 \definecolor{accessibleGreen}{HTML}{1E6B3F}
 \definecolor{accessibleRed}{HTML}{A61B1B}
-
-
 
 
 \definecolor{deepNavy}{HTML}{0B2545}
@@ -136,3 +163,19 @@
 \end{tikzpicture}
 \xmalt{}
 }
+
+% From PerimeterArea.tex 
+\usepackage{tikz,pgfplots}
+\usepackage{xcolor-material}
+
+\usetikzlibrary{shapes.geometric, angles, quotes}
+\usetikzlibrary{matrix}
+
+\usepackage{tikz}
+\usetikzlibrary{decorations.markings}
+\usetikzlibrary{arrows}
+
+\tikzset{->-/.style={decoration={
+  markings,
+  mark=at position #1 with {\arrow{>}}},postaction={decorate}}}
+
