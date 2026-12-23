@@ -30,7 +30,7 @@ Find the perimeter of the polygon.
 \begin{center}
 \begin{tikzpicture}[scale=1, >=latex]
     % Quadrilateral
-    \draw[fill=royalpurple!50, draw=black, very thick, line join=round]
+    \draw[fill=green!60, draw=black, very thick, line join=round]
         (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
 
     % Reusable high-contrast label style
@@ -43,7 +43,6 @@ Find the perimeter of the polygon.
             inner sep=2pt
         }
     }
-
     % Side-length labels
     \node[length label, above left=2pt]  at (1.5, 1.5) {$\mathbf{5}\,\mathbf{cm}$};
     \node[length label, below=4pt]       at (2.0, 0.0) {$\mathbf{4}\,\mathbf{cm}$};
@@ -53,22 +52,11 @@ Find the perimeter of the polygon.
 \end{center}
 
 
-\begin{center}
-\begin{tikzpicture}[scale=1, >=latex]
-    % Quadrilateral filled with mulberry and outlined with a thick black border
-    \draw[fill=green!80, draw=black, very thick, line join=round]   % royalpurple!50 looks good too! 
-        (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
 
-    % Whole-number side length labels positioned cleanly along each edge
-    \node[above left=2pt]  at (1.5, 1.5) {$5\text{ cm}$};
-    \node[below=4pt]       at (2.0, 0.0) {$4\text{ cm}$};
-    \node[below right=2pt] at (4.5, 0.5) {$2\text{ cm}$};
-    \node[above right=2pt] at (4.0, 2.0) {$4\text{ cm}$};
-    
-    
-\end{tikzpicture}
-\xmalt{A shaded four-sided polygon with side lengths labeled 4 cm along the top-left edge, 4 cm along the top-right edge, 2 cm along the bottom-right edge, and 4 cm along the bottom edge.}
-\end{center}
+
+
+
+
 
 
 
@@ -218,30 +206,12 @@ Consider the figure shown below.
     \node[right=3pt] at (10.5,5.5) {\large $\mathbf{3\,m}$};
     \node[above=2pt] at (9.25,7)   {\large $\mathbf{2\,m}$};
     \node[right=3pt] at (8,8.5)    {\large $\mathbf{3\,m}$};
-    \node[above=3pt] at (5.5,10)   {\Large $\mathbf{?}$};
-  \end{tikzpicture}
-  %\xmalt{An L-shaped polygon with labeled side lengths: a bottom base of 7 meters, a left vertical side of 6 meters, a lower-right vertical side of 3 meters, a horizontal step inward of 2 meters, an upper-right vertical side of 3 meters, and a top horizontal side marked with a question mark.}
-\end{center}
-
-
-
-\vspace{0.2in}
-\begin{center}
-  \begin{tikzpicture}[x=0.6cm, y=0.6cm]
-    % Fill and draw the L-shaped polygon with a light midnight blue tint
-    \filldraw[fill=midnightblue!40, draw=black, thick]
-      (3,4) -- (10.5,4) -- (10.5,7) -- (8,7) -- (8,10) -- (3,10) -- cycle;
-
-    % Dimension labels
-    \node at (6.75, 3.3) {$7$ \text{m}};
-    \node at (1.9, 7) {$6$ m};
-    \node at (11.3, 5.5) {$3$ m};
-    \node at (9.25, 7.5) {$2$ m};
-    \node at (8.7, 8.5) {$3$ m};
-    \node at (5.5, 10.6) {\Large \textbf{?}};
+    \node[above=3pt] at (5.5,10)   {\large \textbf{?}};
   \end{tikzpicture}
   \xmalt{An L-shaped polygon with labeled side lengths: a bottom base of 7 meters, a left vertical side of 6 meters, a lower-right vertical side of 3 meters, a horizontal step inward of 2 meters, an upper-right vertical side of 3 meters, and a top horizontal side marked with a question mark.}
 \end{center}
+
+
 
 
 \begin{enumerate}
@@ -279,28 +249,6 @@ Since the figure is made of two rectangles, add the area of each rectangle to fi
 
 \begin{center}
   \begin{tikzpicture}[x=0.6cm, y=0.6cm]
-    % Fill and draw the L-shaped polygon with a light midnight blue tint
-    \filldraw[fill=midnightblue!40, draw=black, thick]
-      (3,4) -- (10.5,4) -- (10.5,7) -- (8,7) -- (8,10) -- (3,10) -- cycle;
-
-    % Dashed line splitting the figure into two rectangles
-    \draw[dashed, thick] (3,7) -- (8,7);
-
-    % Dimension labels, anchored to the middle of each side
-    \node[below=3pt] at (6.75,4) {$7\,\mathrm{m}$};
-    \node[left=3pt]  at (3,7)    {$6\,\mathrm{m}$};
-    \node[right=3pt] at (10.5,5.5) {$3\,\mathrm{m}$};
-    \node[above=2pt] at (9.25,7) {$2\,\mathrm{m}$};
-    \node[right=3pt] at (8,8.5)  {$3\,\mathrm{m}$};
-    \node[above=3pt] at (5.5,10) {\Large $\mathbf{?}$};
-  \end{tikzpicture}
-  %\xmalt{An L-shaped polygon with labeled side lengths: a bottom base of 7 meters, a left vertical side of 6 meters, a lower-right vertical side of 3 meters, a horizontal step inward of 2 meters, an upper-right vertical side of 3 meters, and a top horizontal side marked with a question mark.}
-\end{center}
-
-
-
-    \begin{center}
-  \begin{tikzpicture}[x=0.6cm, y=0.6cm]
     % Fill and draw the L-shaped polygon
     \filldraw[fill=midnightblue!40, draw=black, thick ]
       (3,4) -- (10.5,4) -- (10.5,7) -- (8,7) -- (8,10) -- (3,10) -- cycle;
@@ -314,9 +262,9 @@ Since the figure is made of two rectangles, add the area of each rectangle to fi
     \node[right=3pt] at (10.5,5.5) {\large $\mathbf{3\,m}$};
     \node[above=2pt] at (9.25,7)   {\large $\mathbf{2\,m}$};
     \node[right=3pt] at (8,8.5)    {\large $\mathbf{3\,m}$};
-    \node[above=3pt] at (5.5,10)   {\Large $\mathbf{?}$};
+    \node[above=3pt] at (5.5,10)   {\large \textbf{?}};
   \end{tikzpicture}
-  %\xmalt{An L-shaped polygon with labeled side lengths: a bottom base of 7 meters, a left vertical side of 6 meters, a lower-right vertical side of 3 meters, a horizontal step inward of 2 meters, an upper-right vertical side of 3 meters, and a top horizontal side marked with a question mark.}
+  \xmalt{The same L-shaped polygon as before, but now with a dashed line splitting the figure into two rectangles.}
 \end{center}
 \end{hint}
 
@@ -328,7 +276,7 @@ Since the figure is made of two rectangles, add the area of each rectangle to fi
 
 \begin{definition}[\textbf{Parallelogram}]
 
-A \(\textbf{parallelogram}\) is a four-sided polygon with opposite sides that are parallel and equal in length. Its base, $b$, is the side that meets the height at a right angle.
+A \textbf{parallelogram} is a four-sided polygon with opposite sides that are parallel and equal in length. Its base, $b$, is the side that meets the height at a right angle.
 
 
 \begin{center}
@@ -336,7 +284,7 @@ A \(\textbf{parallelogram}\) is a four-sided polygon with opposite sides that ar
   % Parallelogram node filled with midnightblue!40
   \node (a) [trapezium, trapezium left angle=60, trapezium right angle=120,
              minimum width=3cm, minimum height=2cm, draw=black, thick,
-             fill=green!60,
+             fill=royalpurple!50,
              label={[below/.expanded=\pgfkeysvalueof{/pgf/inner ysep},
                      inner ysep=+0pt]bottom side:$b$},
              label=left:$a$,
