@@ -26,6 +26,33 @@ inch and mile.
 \begin{problem}
 Find the perimeter of the polygon. 
 
+
+\begin{center}
+\begin{tikzpicture}[scale=1, >=latex]
+    % Quadrilateral
+    \draw[fill=royalpurple!50, draw=black, very thick, line join=round]
+        (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
+
+    % Reusable high-contrast label style
+    \tikzset{
+        length label/.style={
+            font=\bfseries\large,
+            text=black,
+            text opacity=1,
+            fill=white,
+            inner sep=2pt
+        }
+    }
+
+    % Side-length labels
+    \node[length label, above left=2pt]  at (1.5, 1.5) {$\mathbf{5}\,\mathbf{cm}$};
+    \node[length label, below=4pt]       at (2.0, 0.0) {$\mathbf{4}\,\mathbf{cm}$};
+    \node[length label, below right=2pt] at (4.5, 0.5) {$\mathbf{2}\,\mathbf{cm}$};
+    \node[length label, above right=2pt] at (4.0, 2.0) {$\mathbf{4}\,\mathbf{cm}$};
+\end{tikzpicture}
+\end{center}
+
+
 \begin{center}
 \begin{tikzpicture}[scale=1, >=latex]
     % Quadrilateral filled with mulberry and outlined with a thick black border
@@ -158,15 +185,15 @@ area of the walkway.
 \begin{enumerate}
   \item Find the area of the larger rectangle (walkway and pool).
 
-\textrm{Area of the Larger Rectangle} $ = \answer{} $ \wordChoice{\choice[correct]{ft}\choice{ft$^2$}}
+$\textrm{Area of the Larger Rectangle}  = \answer{} $ \wordChoice{\choice[correct]{ft}\choice{ft$^2$}}
 
 \item Find the area of the smaller rectangle (pool).
 
-\textrm{Area of the Smaller Rectangle} $ = \answer{} $ \wordChoice{\choice[correct]{ft}\choice{ft$^2$}}
+$\textrm{Area of the Smaller Rectangle}  = \answer{} $ \wordChoice{\choice[correct]{ft}\choice{ft$^2$}}
 
 \item Subtract the area of smaller rectangle from the larger rectangle to find the area of the walkway.
 
-\textrm{Area of the Walkway} $ = \answer{} $ \wordChoice{\choice[correct]{ft}\choice{ft$^2$}}
+$\textrm{Area of the Walkway} = \answer{} $ \wordChoice{\choice[correct]{ft}\choice{ft$^2$}}
 
 \end{enumerate}
 
