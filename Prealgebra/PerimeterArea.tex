@@ -18,7 +18,10 @@
 
 \section*{Polygons and Perimeter}
 
-A \textbf{polygon} is a two-dimensional closed figure formed with straight-line segments, such as a rectangle or triangle.  \textbf{Perimeter} is the \textbf{total distance around a shape} and is found by adding the lengths of each side.  The units of perimeter will be the same as the unit of length for each side.  Some common units of perimeter are feet, meter, inch and mile.
+A \textbf{polygon} is a two-dimensional closed figure formed with straight-line segments, such as a rectangle or triangle.  
+\textbf{Perimeter} is the \textbf{total distance around a shape} and is found by adding the lengths of each side.  The 
+units of perimeter will be the same as the unit of length for each side.  Some common units of perimeter are feet, meter, 
+inch and mile.
 
 \begin{problem}
 Find the perimeter of the polygon. 
@@ -57,14 +60,14 @@ Add the lengths of each side of the polygon: $5 + 4 + 2 + 4$
 \newpage
 \section*{Area}
 
-\textbf{Area} is a measure of the \textbf{amount of surface enclosed in a two-dimensional region}.  The \textbf{units} of area
-are \textbf{squared}.  A square that is 1 inch on each side has an area of 1 square inch, written
-as 1 $\textrm{in}^2.$  A square that is 1 ft on each side has an area of 1 $\textrm{ft}^2$
+\textbf{Area} is a measure of the \textbf{amount of surface enclosed in a two-dimensional region}.  
+The \textbf{units} of area are \textbf{squared}.  A square that is 1 inch on each side has an area of 1 square inch, written
+as 1 $\textrm{in}^2.$  A square that is 1 ft on each side has an area of 1 $\textrm{ft}^2$,
 and so on.
 
 
 \vspace{0.1in}
-The \textbf{area} of the rectangle shown below can be found by adding the total number of square feet.  
+The area of the rectangle shown below can be found by adding the total number of square feet.  
 
 
 \begin{center}
@@ -105,7 +108,7 @@ Finding the area of the rectangle can be simplified by noting that the above pro
 
 \begin{definition}{\textbf{Perimeter and Area of a Rectangle}}
 
-A \textbf{rectangle} is a four-sided polygon with four right ($90^\circ$) angles.  The longest side is called
+A \textbf{rectangle} is a four-sided polygon with four \textbf{right} ($90^\circ$) angles.  The longest side is called
 the \textbf{length} and the shortest side is called the \textbf{width}, denoted by $l$ and $w,$ respectively.
 
 \begin{center}
@@ -135,6 +138,132 @@ the \textbf{length} and the shortest side is called the \textbf{width}, denoted 
 \begin{remark} 
 A \textbf{square} is a special case of a rectangle, in which the length equals the width.
 \end{remark}
+
+
+\begin{problem}
+A 2 ft wide concrete walkway surrounding a pool is going to be installed as shown below.  Follow the steps below to find the area of the walkway.
+
+%If it costs \$5 per square foot to install sod, what is the total cost?
+
+
+
+\vspace{0.2in}
+
+\begin{center}
+    \includegraphics[width=0.75\textwidth, alt={Illustration of a mountain hiking trail leading from a campsite up to a rocky peak, with two wooden trail signs. The sign on the left reads Summit Peak: 4820 ft, and the sign on the right reads Base Camp: 1390 ft.}]{plainpool.jpg}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[scale=1, >=latex]
+    % Outer green deck/yard (22 ft x 14 ft)
+    \node[rectangle, thick, draw=black, fill=green!80, minimum width=4cm, minimum height=3cm] (yard) at (0,0) {};
+    \node[below=4pt] at (yard.south) {22 ft};
+    \node[right=4pt] at (yard.east)  {14 ft};
+
+    % Inner blue pool
+    \node[rectangle, thick, draw=black, fill=darkpastelblue!70, minimum width=3cm, minimum height=2cm] (r) at (0,0) {};
+
+    % Two smooth waves: one in the middle, one above and to the left
+    \draw[white!85!darkpastelblue, thick, line cap=round]
+        (-0.35, -0.02) to[bend left=18] ( 0.05, -0.02) to[bend right=18] ( 0.45, -0.02)
+        (-1.15,  0.42) to[bend left=18] (-0.75,  0.42) to[bend right=18] (-0.35,  0.42);
+
+    % Pool dimension labels placed inside the pool
+    \node[above=2pt, font=\footnotesize] at (r.south) {18 ft};
+    \node[left=2pt, font=\footnotesize]  at (r.east)  {10 ft};
+\end{tikzpicture}
+%\xmalt{A green rectangle measuring 22 ft by 14 ft surrounding a smaller blue rectangular pool with two smooth wave lines in the water, labeled 18 ft along its bottom inside edge and 10 ft along its right inside edge.}
+\end{center}
+
+
+Find the area of the larger rectangle (walkway and pool).
+
+\[ \textbf{Area of the Larger Rectangle} = \answer{} \] 
+
+Find the area of the smaller rectangle (pool).
+
+\[ \textbf{Area of the Smaller Rectangle} = \answer{} \]
+
+Subtract the area of smaller rectangle from the larger rectangle to find the area of the walkway.
+
+\[ \textbf{Area of the Walkway} = \answer{} \]
+
+
+\end{problem}
+
+
+\begin{problem}
+Consider the figure shown below.
+
+
+\vspace{0.2in}
+\begin{center}
+  \begin{tikzpicture}[x=0.6cm, y=0.6cm]
+    % Fill and draw the L-shaped polygon with a light midnight blue tint
+    \filldraw[fill=midnightblue!40, draw=black, thick]
+      (3,4) -- (10.5,4) -- (10.5,7) -- (8,7) -- (8,10) -- (3,10) -- cycle;
+
+    % Dimension labels
+    \node at (6.75, 3.3) {$7$ \text{m}};
+    \node at (1.9, 7) {$6$ m};
+    \node at (11.3, 5.5) {$3$ m};
+    \node at (9.25, 7.5) {$2$ m};
+    \node at (8.7, 8.5) {$3$ m};
+    \node at (5.5, 10.6) {\Large \textbf{?}};
+  \end{tikzpicture}
+  %\xmalt{An L-shaped polygon with labeled side lengths: a bottom base of 7 meters, a left vertical side of 6 meters, a lower-right vertical side of 3 meters, a horizontal step inward of 2 meters, an upper-right vertical side of 3 meters, and a top horizontal side marked with a question mark.}
+\end{center}
+
+
+Find the missing side length, then find the perimeter.  
+
+\[ \textbf{Missing side length} = \answer{5} \] 
+
+\begin{center}
+  $\textbf{Perimeter} = \answer{26}$ \wordChoice{\choice[correct]{m}\choice{m$^2$}}
+\end{center}
+
+
+\begin{hint}
+To find the missing side length, note that the missing side length plus the $2$ m dimension is equal to the $7$ m dimension at the bottom: $? + 2 = 7.$  
+\end{hint}
+
+Find the area of the figure.
+
+\begin{center}
+  $\textbf{Area} = \answer{36}$ \wordChoice{\choice{m}\choice[correct]{m$^2$}}
+\end{center}
+ 
+
+\begin{hint}
+Since the figure is made of two rectangles, add the area of each rectangle to find the total area. 
+
+
+\begin{center}
+  \begin{tikzpicture}[x=0.6cm, y=0.6cm]
+    % Fill and draw the L-shaped polygon with a light midnight blue tint
+    \filldraw[fill=midnightblue!40, draw=black, thick]
+      (3,4) -- (10.5,4) -- (10.5,7) -- (8,7) -- (8,10) -- (3,10) -- cycle;
+
+    % Dashed line separating the top and bottom rectangles
+    \draw[dashed, thick, black] (3,7) -- (8,7);
+
+    % Dimension labels
+    \node at (6.75, 3.3) {$7$ \text{m}};
+    \node at (1.9, 7) {$6$ m};
+    \node at (11.3, 5.5) {$3$ m};
+    \node at (9.25, 7.5) {$2$ m};
+    \node at (8.7, 8.5) {$3$ m};
+    \node at (5.5, 10.6) {\Large \textbf{?}};
+  \end{tikzpicture}
+  %\xmalt{An L-shaped polygon divided horizontally by a dashed line into a top rectangle and a bottom rectangle, with labeled side lengths: a bottom base of 7 meters, a left vertical side of 6 meters, a lower-right vertical side of 3 meters, a horizontal step inward of 2 meters, an upper-right vertical side of 3 meters, and a top horizontal side marked with a question mark.}
+\end{center}
+\end{hint}
+
+\end{problem}
+
+
+
 
 
 \end{document}
