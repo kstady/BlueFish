@@ -13,22 +13,64 @@
 \maketitle
 
 
-\section*{Why Practice Multiplication?}
+\section*{Multiplication}
 
-Knowing basic multiplication facts is a fundamental skill that will help you throughout this class and beyond.  Remember that multiplication 
-is just a shortcut for repeated addition of the same number.  For example, $4 \times 3$ is shorthand for adding the number $3$ 
-four times, which is equivalent to adding the number $4$ three times ($3 \times 4$).  
+Knowing basic multiplication facts is a fundamental skill that will help you throughout this class and beyond.  
+Remember that multiplication is just a shortcut for repeated addition of the same number.  Adding the number $3$ four times gives
+
+\[ 3 + 3 + 3 + 3 = 12, \]
+
+which can be written as $4 \times 3 = 12.$   Note that this is equivalent to adding the number $4$ three times ($3 \times 4 = 12$).  
+
 
 \begin{align*}
 4 \times 3 &= 3 + 3 + 3 + 3   & \qquad\qquad  3 \times 4 &= 4 + 4 + 4 \\
            &= 12              & \qquad\qquad             &= 12
 \end{align*}
 
-Below is a multiplication table for the numbers $1$ through $10$.  The numbers along the diagonal are called \textbf{perfect squares}, 
-which result from multiplying a number by itself.  For example, the numbers $9$ and $49$ are perfect squares because $3 \cdot 3 = 9$ and 
-$7 \cdot 7 = 49$.  Note that you only need to memorize half of the table: the diagonal and above (or below), since the order in which we multiply 
-numbers does not change the result.  This property of multiplication is called the \textbf{commutative property}.
+Therefore, the order in which we multiply numbers does not change the result. This property of multiplication is called the 
+\textbf{commutative property}.
 
+\subsection*{Products and Factors}
+
+The result of multiplying numbers is called a \textbf{product}.  The numbers that are multiplied are called \textbf{factors}.
+In the figure below, the numbers $2$ and $3$ are factors, and the number $6$ is the product.
+
+\begin{center}
+\begin{tikzpicture}[
+    labelstyle/.style={font=\bfseries},
+    arrowstyle/.style={-{Straight Barb[angle=60:4pt 2]}, line width=0.6pt, shorten >=2pt, shorten <=2pt}
+]
+    % Equation nodes
+    \node[font=\Large] (two) {$2$};
+    \node[font=\Large, right=0.15cm of two] (times) {$\times$};
+    \node[font=\Large, right=0.15cm of times] (three) {$3$};
+    \node[font=\Large, right=0.15cm of three] (eq) {$=$};
+    \node[font=\Large, right=0.15cm of eq] (six) {$6$};
+
+    % Labels
+    \node[labelstyle, above=0.8cm of three] (topfactor) {Factor};
+    \node[labelstyle, below=0.8cm of two] (botfactor) {Factor};
+    \node[labelstyle, below=0.8cm of six] (product) {Product};
+
+    % Arrows
+    \draw[arrowstyle] (topfactor) -- (three);
+    \draw[arrowstyle] (botfactor) -- (two);
+    \draw[arrowstyle] (product) -- (six);
+\end{tikzpicture}
+\xmalt{Multiplication equation 2 times 3 equals 6. Arrows point to the numbers 2 and 3, labeling each as a Factor, and an arrow points to 6, labeling it as the Product.}
+
+\end{center}
+
+\section*{Multiplication Table}
+
+Below is a multiplication table for the numbers $1$ through $10$.  Each row lists the products of its first number and the
+numbers $1$ through $10.$ For example, the row beginning with $3$ shows the products of \(3 \times 1\) up to \(3 \times 10\) (\(3, 6, 9, \dots, 30\)).
+
+
+The numbers along the diagonal are called \textbf{perfect squares},  which result from multiplying a number by itself.  For example, the numbers $9$ and $49$ are perfect squares because $3 \cdot 3 = 9$ and 
+$7 \cdot 7 = 49$.  Note that you only need to memorize half of the table: the diagonal and above (or below), since the order in which we multiply 
+numbers does not change the result.  
 ~ \\[1em]
 \definecolor{diagblue}{HTML}{9CC1E6}
 \begin{center}
@@ -93,7 +135,8 @@ highlighted.}
 
 \section*{Practice Problems}
 
-Use the problems below to test your multiplication skills. \textbf{To check your answers}, click the blue box with a question mark or use the \textbf{Enter} key on your keyboard. If your answer is wrong, you will see a red box with an x and you can try again. If 
+Use the problems below to test your multiplication skills. \textbf{To check your answers}, click the blue box with a question mark or 
+use the \textbf{Enter} key on your keyboard. If your answer is wrong, you will see a red box with an X and you can try again. If 
 your answer is correct, it will turn blue. 
 
 \begin{problem}  Multiply.
