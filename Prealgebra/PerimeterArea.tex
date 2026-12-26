@@ -31,7 +31,7 @@ Find the perimeter of the polygon.
 \begin{center}
 \begin{tikzpicture}[scale=1, >=latex]
     % Quadrilateral
-    \draw[fill=yellowgreen!85!black!50, draw=black, very thick, line join=round] %    royalpurple!50
+    \draw[fill=yellowgreen!85!black!60, draw=black, very thick, line join=round] %    royalpurple!50
         (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
 
     % Reusable high-contrast label style
@@ -269,39 +269,6 @@ Since the figure is made of two rectangles, add the area of each rectangle to fi
 
 \end{problem}
 
-\begin{definition}[\textbf{Perimeter and Area of a Parallelogram}]
-
-A \textbf{parallelogram} is a four-sided polygon with opposite sides that are parallel and equal in length. Its base, $b$, is the side that meets the height, $h$, at a right angle.
-
-\begin{center}
-\begin{tabular}{m{0.34\textwidth} @{\hspace{2.5em}} m{0.58\textwidth}}
-    \centering
-    \textbf{Perimeter} \newline $P = 2a + 2b$ \par\vspace{1em} \textbf{Area} \newline $A = bh$
-    &
-    \centering\arraybackslash
-    \begin{image}
-    \begin{tikzpicture}[scale=1.35, >=latex]
-        % Invisible left & bottom padding to push the parallelogram right and add bottom space
-        \node at (-0.8, -0.75) {\phantom{.}};
-
-        % Main shaded parallelogram
-        \draw[very thick, fill=dustyiris!40] (0,0) -- (3.2,0) -- (4.2,2) -- (1,2) -- cycle;
-
-        % Dashed height line and right-angle marker
-        \draw[thick, densely dashed] (1,2) -- (1,0);
-        \draw[thick] (1, 0.2) -- (1.2, 0.2) -- (1.2, 0);
-
-        % Bold + Italic math variables
-        \node[font=\Large] at (1.6, -0.35) {$\boldsymbol{b}$};
-        \node[font=\Large] at (0.25, 1.05) {$\boldsymbol{a}$};
-        \node[font=\Large] at (1.3, 0.95) {$\boldsymbol{h}$};
-    \end{tikzpicture}
-    \xmalt{A shaded parallelogram with bottom base labeled b, left slanted side labeled a, and a vertical dashed height line labeled h forming a right angle with the base.}
-    \end{image}
-\end{tabular}
-\end{center}
-\end{definition}
-
 
 \begin{definition}[\textbf{Perimeter and Area of a Parallelogram}]
 
@@ -346,25 +313,34 @@ interior angles of rectangles and squares are all right angles, while the interi
 \begin{problem}
 Consider the parallelogram shown below. 
 
-
-\vspace{0.2in}
 \begin{center}
-\begin{tikzpicture}
-\node (a) [trapezium, trapezium left angle=60, trapezium right angle=120,
-           minimum width=3cm, minimum height=2cm, draw, thick, fill=poolblue!30,
-           label={[below/.expanded=\pgfkeysvalueof{/pgf/inner ysep},
-                   inner ysep=+0pt] bottom side:\small $10$ in},
-           label=left:{\small $15$ in },
-           coordinate suffix = blc at bottom left corner,
-           coordinate suffix = nw  at north west,
-           outer sep=+0pt,
-           ] {};
-\draw [thick, densely dashed] (a nw) -- node [right] {\small $12$ in} (a nw |- a.south) coordinate (a1);
+\begin{tikzpicture}[scale=1.35, >=latex]
+    % Main shaded parallelogram
+    \draw[very thick, fill=poolblue!30, line join=round] (0,0) -- (3.2,0) -- (4.2,2) -- (1,2) -- cycle;
 
-\draw[thick] (-1.2,-1)--(-1.2,-0.8)--(-1, -0.8);
+    % Dashed height line and right-angle marker
+    \draw[thick, densely dashed] (1,2) -- (1,0);
+    \draw[thick] (1, 0.2) -- (1.2, 0.2) -- (1.2, 0);
+
+    % Exact label style from your Problem 1 image
+    \tikzset{
+        length label/.style={
+            font=\bfseries\large,
+            text=black,
+            text opacity=1,
+            fill=white,
+            inner sep=2pt
+        }
+    }
+
+    % Dimensions styled to match Problem 1
+    \node[length label, below=4pt] at (1.6, 0) {$\mathbf{10}\,\mathbf{in}$};
+    \node[length label, left=4pt]  at (0.5, 1) {$\mathbf{15}\,\mathbf{in}$};
+    \node[right=3pt, font=\bfseries\large] at (1, 1) {$\mathbf{12}\,\mathbf{in}$};
 \end{tikzpicture}
 \xmalt{A parallelogram shown with base 10 inches, slanted side 15 inches and a vertical dashed height line 12 inches forming a right angle with the base.}
 \end{center}
+
 
 
 \begin{enumerate}
