@@ -27,10 +27,11 @@ inch and mile.
 Find the perimeter of the polygon. 
 
 
+
 \begin{center}
 \begin{tikzpicture}[scale=1, >=latex]
     % Quadrilateral
-    \draw[fill=royalpurple!50, draw=black, very thick, line join=round]
+    \draw[fill=yellowgreen!85!black!45, draw=black, very thick, line join=round] %    royalpurple!50
         (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
 
     % Reusable high-contrast label style
@@ -76,10 +77,10 @@ and so on.
 To find the area enclosed by the rectangle shown below, divide it into squares measuring $1$ square foot, then count 
 the total number of squares.  Since there are $8$ squares, the area of the rectangle is $8$ square feet, written as $8\text{ ft}^2.$
 
-\definecolor{cornflower}{HTML}{4A77E5}
+\definecolor{steelblue}{HTML}{4682B4}
 
 \begin{center}
-\begin{tikzpicture}[fill=cornflower!40]
+\begin{tikzpicture}[fill=steelblue!30]
     \matrix[
         matrix of nodes,
         nodes={draw=black, thick, fill, minimum size=1.6cm, inner sep=0pt},
@@ -108,11 +109,40 @@ Finding the area of the rectangle can be simplified by noting that the above pro
 width: $4 \times 2$.
 
 
-\begin{definition}{\textbf{Perimeter and Area of a Rectangle}}
 
-A \textbf{rectangle} is a four-sided polygon with four \textbf{right} ($90^\circ$) angles.  The longest side is called
-the \textbf{length} and the shortest side is called the \textbf{width}, denoted by $l$ and $w,$ respectively.
+\begin{definition}[Perimeter and Area of a Rectangle]
+A \textbf{rectangle} is a four-sided polygon with four \textbf{right} ($90^\circ$) angles. The longest side is called the \textbf{length} and the shortest side is called the \textbf{width}, denoted by $l$ and $w$, respectively.
 
+\begin{center}
+\begin{tabular}{m{0.34\textwidth} m{0.58\textwidth}}
+    \centering
+    \textbf{Perimeter} \par $P = 2l + 2w$ \par \vspace{1em} \textbf{Area} \par $A = lw$
+    &
+    \centering\arraybackslash
+    \begin{image}
+    \begin{tikzpicture}[scale=1.35, >=latex]
+        % Main shaded rectangle
+        \draw[very thick, fill=steelblue!40] (1,1) -- (1,3) -- (5,3) -- (5,1) -- cycle;
+
+        % Right-angle corner markers
+        \draw[thick] (1, 1.15) -- (1.15, 1.15) -- (1.15, 1)
+                     (1, 2.85) -- (1.15, 2.85) -- (1.15, 3)
+                     (5, 2.85) -- (4.85, 2.85) -- (4.85, 3)
+                     (5, 1.15) -- (4.85, 1.15) -- (4.85, 1);
+
+        % Bold + Italic math variables
+        \node[font=\Large] at (3, 0.65) {$\boldsymbol{l}$};
+        \node[font=\Large] at (5.35, 2) {$\boldsymbol{w}$};
+    \end{tikzpicture}
+    \xmalt{A shaded rectangle with four right-angle corner markers, bottom side labeled l, and right side labeled w.}
+    \end{image}
+\end{tabular}
+\end{center}
+\end{definition}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{definition}[Perimeter and Area of a Rectangle]
 A \textbf{rectangle} is a four-sided polygon with four \textbf{right} ($90^\circ$) angles. The longest side is called the \textbf{length} and the shortest side is called the \textbf{width}, denoted by $l$ and $w$, respectively.
 
@@ -127,7 +157,7 @@ A \textbf{rectangle} is a four-sided polygon with four \textbf{right} ($90^\circ
     &
     \begin{tikzpicture}[scale=1.35, >=latex, baseline=(current bounding box.center)]
         % Main shaded rectangle
-        \draw[very thick, fill=cornflower!30] (1,1) -- (1,3) -- (5,3) -- (5,1) -- cycle;
+        \draw[very thick, fill=steelblue!30] (1,1) -- (1,3) -- (5,3) -- (5,1) -- cycle;
 
         % Right-angle corner markers
         \draw[thick] (1, 1.15) -- (1.15, 1.15) -- (1.15, 1)
@@ -273,14 +303,14 @@ Since the figure is made of two rectangles, add the area of each rectangle to fi
 
 A \textbf{parallelogram} is a four-sided polygon with opposite sides that are parallel and equal in length. Its base, $b$, is the side that meets the height at a right angle.
 
-\definecolor{yellowgreen}{HTML}{9ACD32}
 
 \begin{center}
 \begin{tabular}{m{0.34\textwidth} @{\hspace{2.5em}} m{0.58\textwidth}}
     \centering
-    \textbf{Perimeter} \par\vspace{0.3em}
-    $P = 2a + 2b$ \par\vspace{1.2em}
-    \textbf{Area} \par\vspace{0.3em}
+    \textbf{Perimeter} \par\vspace{0.1em}
+    $P = 2a + 2b$ \par\vspace{1em}
+
+    \textbf{Area} \par\vspace{0.1em}
     $A = bh$
     &
     \centering\arraybackslash
