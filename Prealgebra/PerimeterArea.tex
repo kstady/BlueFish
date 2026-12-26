@@ -30,7 +30,7 @@ Find the perimeter of the polygon.
 \begin{center}
 \begin{tikzpicture}[scale=1, >=latex]
     % Quadrilateral
-    \draw[fill=green!60, draw=black, very thick, line join=round]
+    \draw[fill=royalpurple!50, draw=black, very thick, line join=round]
         (0,0) -- (3,3) -- (5,1) -- (4,0) -- cycle;
 
     % Reusable high-contrast label style
@@ -50,16 +50,6 @@ Find the perimeter of the polygon.
     \node[length label, above right=2pt] at (4.0, 2.0) {$\mathbf{4}\,\mathbf{cm}$};
 \end{tikzpicture}
 \end{center}
-
-
-
-
-
-
-
-
-
-
 
 
 $\text{Perimeter} = \answer[format=integer]{15}$ \wordChoice{ \choice[correct]{cm} \choice{cm$^2$} }
@@ -82,7 +72,9 @@ and so on.
 
 
 \vspace{0.1in}
-The area of the rectangle shown below can be found by adding the total number of square feet.  
+
+To find the area enclosed by the rectangle shown below, divide it into squares measuring $1$ square foot, then count 
+the total number of squares.  Since there are $8$ squares, the area of the rectangle is $8$ square feet, written as $8\text{ ft}^2.$
 
 
 \begin{center}
@@ -109,16 +101,10 @@ The area of the rectangle shown below can be found by adding the total number of
 \xmalt{A grid of 8 shaded squares arranged in 2 rows and 4 columns. The bottom-left square is labeled 1 ft along its left edge, 1 ft along its bottom edge, and 1 square foot inside its center.}
 \end{center}
 
-\begin{align*}
-\text{Area} &= 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 \\
-            &= 8  \text{ ft}^\mathbf{2}
-\end{align*}
 
 
-Finding the area of the rectangle can be simplified by noting that the above process is equivalent to multiplying the length and width: $4 \times 2$.
-
-
-
+Finding the area of the rectangle can be simplified by noting that the above process is equivalent to multiplying the length and 
+width: $4 \times 2$.
 
 
 \begin{definition}{\textbf{Perimeter and Area of a Rectangle}}
@@ -137,16 +123,20 @@ the \textbf{length} and the shortest side is called the \textbf{width}, denoted 
                  (5, 2.85) -- (4.85, 2.85) -- (4.85, 3)
                  (5, 1.15) -- (4.85, 1.15) -- (4.85, 1);
 
-    % Side labels and formulas
-    \node at (3, 0.7) {$l$};
-    \node at (5.3, 2) {$w$};
-    \node at (8, 3) {\textbf{Perimeter }};
-    \node at (8.1, 2.5) {$P = 2l + 2w$};
-    \node at (7.53, 1.5) {\textbf{Area }};
-    \node at (7.68, 1) {$A = lw$};
+    % Side labels (larger font, slightly nudged outward for breathing room)
+    \node[font=\large] at (3, 0.65) {$l$};
+    \node[font=\large] at (5.35, 2) {$w$};
+
+    % Formulas (left-aligned using anchor=west for cleaner alignment at larger sizes)
+    \node[anchor=west] at (7.0, 2.85) {\textbf{Perimeter}};
+    \node[anchor=west, font=\large] at (7.0, 2.35) {$P = 2l + 2w$};
+    \node[anchor=west] at (7.0, 1.55) {\textbf{Area}};
+    \node[anchor=west, font=\large] at (7.0, 1.05) {$A = lw$};
 \end{tikzpicture}
-\xmalt{A shaded rectangle with four right-angle corner markers, bottom side labeled l, and right side labeled w. To the right of the rectangle are two formulas: Perimeter of a Rectangle, P equals 2l plus 2w, and Area of a Rectangle, A equals lw.}
+\xmalt{A shaded rectangle with four right-angle corner markers, bottom side labeled l, and right side labeled w. To the right of the 
+rectangle are two formulas: Perimeter of a Rectangle, P equals 2l plus 2w, and Area of a Rectangle, A equals lw.}
 \end{center}
+
 \end{definition}
 
 
@@ -284,7 +274,7 @@ A \textbf{parallelogram} is a four-sided polygon with opposite sides that are pa
   % Parallelogram node filled with midnightblue!40
   \node (a) [trapezium, trapezium left angle=60, trapezium right angle=120,
              minimum width=3cm, minimum height=2cm, draw=black, thick,
-             fill=royalpurple!50,
+             fill=green!65,
              label={[below/.expanded=\pgfkeysvalueof{/pgf/inner ysep},
                      inner ysep=+0pt]bottom side:$b$},
              label=left:$a$,
